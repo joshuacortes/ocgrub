@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Pasta Bar Verde Is the Speakeasy Pasta Bar Hiding Downstairs at Verde in Costa Mesa</title>
+    <meta name="description" content="Downstairs at Verde in Costa Mesa, Pasta Bar Verde serves handmade pasta and Italian cocktails Friday through Sunday evenings — here’s what to order.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+/* FOOTER */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+}
+
+.footer-micro {
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 20px;
+}
+</style>
+
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  
+  
+  
+  
+</div>
+
+<script>
+document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+  document.getElementById('ocMobileMenu').classList.toggle('active');
+});
+</script>
+
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-pasta-bar-verde-costa-mesa-600px.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Pasta Bar Verde</h1>
+    <p>Handmade pasta and Italian cocktails in a speakeasy-style bar downstairs at Verde.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p><strong>Pasta Bar Verde</strong> is the downstairs room at Verde in Costa Mesa — a speakeasy-style bar doing handmade pasta and Italian food and drinks, Friday through Sunday evenings only. Verde reached out and sent me their menu and photos for this one, and the menu is short in the best way: five pastas, a few starters, an all-Italian wine list, and cocktails with names like Cigarettes &amp; Coffee.</p>
+<p>Verde calls it Costa Mesa’s only pasta bar experience. Upstairs, Verde is leaning more Italian too — they just built a wood-burning pizza oven imported from Italy, and it’s slated to go live in January. This is the spot to know before that happens.</p>
+<h2>Where to Find It</h2>
+<p><strong>Pasta Bar Verde</strong> (downstairs at Verde Restaurant)<br>
+2675 Irvine Ave D2, Costa Mesa, CA 92627<br>
+Phone: (949) 867-8011
+</p>
+<p>It’s in The Ranch Plaza in Eastside Costa Mesa. Bar Verde has street-level parking in front — head downstairs once you’re inside.</p>
+<iframe src="https://www.google.com/maps?q=2675%20Irvine%20Ave%20D2%2C%20Costa%20Mesa%2C%20CA%2092627&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Pasta Bar Verde"></iframe>
+<h2>Hours</h2>
+<ul><li>Pasta Bar Verde: Friday - Sunday: 5:00 PM - 9:00 PM</li><li>Verde Restaurant (upstairs): Tuesday - Thursday: 4:00 PM - 9:00 PM</li><li>Verde Restaurant (upstairs): Friday - Sunday: 11:00 AM - 9:00 PM</li><li>Verde Restaurant (upstairs): Monday: Closed</li></ul>
+<p>Bar Verde is first come, first served nightly — no reservations downstairs. It only runs three evenings a week, so Friday at 5 PM is the move.</p>
+<h2>What to Order</h2>
+<p>The two dishes in the photos they sent are the ones I’m starting with. The <strong>Spaghetti</strong> ($24) is olive oil, fresh cherry tomato, basil, and parmesan — the bowl in the photo, covered in shaved parm and basil. The <strong>Linguini</strong> ($25) is beef &amp; pork bolognese with lots of parm, and it looks like the one to get if you’re hungry.</p>
+<p>The other three pastas are the <strong>Rigatoni</strong> ($25) with spicy amatriciana, guanciale, and pecorino; the <strong>Orecchiette</strong> ($23) with charred green bean pesto and lemon; and the <strong>Farmers Market Pasta</strong> ($24), which changes daily — ask your server what it is that night.</p>
+<p>To start, the <strong>Little Gem Caesar Salad</strong> ($17) and the <strong>Cheese Plate</strong> ($35, two meats and two cheeses, chef’s selection) are the table shares. To drink, the <strong>Salty Dog</strong> ($17) and the <strong>Pomegranate Spritz</strong> ($15) are the ones I’d order first — and the <strong>Dirty Caper Martini</strong> ($18) is the wildcard.</p>
+<h2>Why I Like It</h2>
+<p>A hidden room, a short menu, and handmade pasta — that’s the whole idea, and it’s a good one. The wine list is all Italian, the cocktails have personality, and the room itself (green tufted booths, low light) looks like the kind of place you end up staying longer than you planned. Verde is at 4.6 stars on Yelp, and this downstairs bar is the reason I’ll be back — especially once the pizza oven fires up in January.</p>
+<h2>Best Time to Go</h2>
+<p>Friday or Saturday right at 5 PM, when the bar opens. It’s first come, first served and it only runs Friday through Sunday, so get there early, grab a booth, and order the linguini before the room fills up.</p>
+<h2>Final Thoughts</h2>
+<p>If you’re in Costa Mesa and want pasta and a drink somewhere that feels a little hidden, Pasta Bar Verde is the call. Get the linguini, sit in the booth, and order a Salty Dog. Follow @pastabarverde on Instagram for the current menu.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+    </div>
+
+    <div>
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+  </div>
+
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
