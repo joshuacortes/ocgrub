@@ -1,6 +1,14 @@
 const newsArticles = [
 
   {
+    title: "Pasta Bar Verde Is the Speakeasy Pasta Bar Hiding Downstairs at Verde in Costa Mesa",
+    slug: "pasta-bar-verde-costa-mesa",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/news-pasta-bar-verde-costa-mesa-600px.jpg?raw=true",
+    meta: "Costa Mesa \u00b7 Italian",
+    excerpt: "Handmade pasta and Italian cocktails in a speakeasy bar downstairs at Verde."
+  },
+
+  {
     title: "Beer, Spirits, and Brisket at Webb's Grainworks in Aliso Viejo",
     slug: "webbs-grainworks-aliso-viejo",
     img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/news-webbs-grainworks-aliso-viejo-600px.jpg?raw=true",
