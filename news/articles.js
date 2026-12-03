@@ -1,6 +1,14 @@
 const newsArticles = [
 
   {
+    title: "Where to Take the Group for a Holiday Dinner in Orange County",
+    slug: "holiday-group-dinner-oc",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/news-the-ranch-restaurant-anaheim-600px.jpg?raw=true",
+    meta: "Orange County \u00b7 Holiday",
+    excerpt: "Six festive spots for a group holiday dinner — Christmas Eve menus, private rooms, and rooms that feel like December."
+  },
+
+  {
     title: "Pasta Bar Verde Is the Speakeasy Pasta Bar Hiding Downstairs at Verde in Costa Mesa",
     slug: "pasta-bar-verde-costa-mesa",
     img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/news-pasta-bar-verde-costa-mesa-600px.jpg?raw=true",
