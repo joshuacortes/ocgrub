@@ -3,7 +3,7 @@ const newsArticles = [
   {
     title: "Where to Take the Group for a Holiday Dinner in Orange County",
     slug: "holiday-group-dinner-oc",
-    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/news-the-ranch-restaurant-anaheim-600px.jpg?raw=true",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/ranch-christmas-prime-rib-600px.jpg?raw=true",
     meta: "Orange County \u00b7 Holiday",
     excerpt: "Six festive spots for a group holiday dinner — Christmas Eve menus, private rooms, and rooms that feel like December."
   },
