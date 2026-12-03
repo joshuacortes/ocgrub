@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Where to Take the Group for a Holiday Dinner in Orange County</title>
+    <meta name="description" content="Six festive, highly rated OC spots for a group holiday dinner — Christmas Eve prix fixe menus, private party rooms, and rooms that feel like December.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 8px 0;
+}
+
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 10px 0;
+}
+
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #ff6b35;
+  color: #fff;
+}
+
+.btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+}
+
+/* MOBILE */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: #ff6b35;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+/* MENU */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  padding: 10px 6px;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #fff;
+  transform: translateX(-100%);
+  transition: transform 0.25s, visibility 0.25s;
+  visibility: hidden;
+  pointer-events: none;
+  padding: 60px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e7eb;
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 18px;
+}
+
+#ocMobileMenu.active {
+  transform: translateX(0);
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+
+/* HERO — short banner, 4px blur, focused on the center of the image */
+.hero {
+  position: relative;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px);
+  transform: scale(1.05);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  margin: 0;
+}
+
+/* ARTICLE */
+.article {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article h2 {
+  margin-top: 28px;
+  margin-bottom: 6px;
+}
+
+.article h2:first-child {
+  margin-top: 0;
+}
+
+/* FOOTER */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+  padding: 8px 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+  padding: 10px 0;
+}
+
+.footer-micro {
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 20px;
+}
+</style>
+
+<!-- ADSENSE (KEEP THIS) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+
+
+
+    </nav>
+
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn" role="button" tabindex="0" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="ocMobileMenu" aria-hidden="true"></div>
+
+<template id="ocMobileMenuLinks">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Cities</a>
+</template>
+
+<script>
+var ocMenuBuilt = false;
+function ocToggleMenu() {
+  var menu = document.getElementById('ocMobileMenu');
+  if (!ocMenuBuilt) {
+    menu.appendChild(document.getElementById('ocMobileMenuLinks').content.cloneNode(true));
+    ocMenuBuilt = true;
+  }
+  var isOpen = menu.classList.toggle('active');
+  menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+  document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+document.getElementById('mobileMenuBtn').addEventListener('click', ocToggleMenu);
+document.getElementById('mobileMenuBtn').addEventListener('keydown', function (e) {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ocToggleMenu(); }
+});
+</script>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-the-ranch-restaurant-anaheim-600px.jpg?raw=true')";"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Where to Take the Group for a Holiday Dinner</h1>
+    <p>Six festive, highly rated spots for the whole crew this December — Christmas Eve menus, private rooms, and rooms that actually feel like the holidays.</p>
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<div class="article">
+
+<p>
+December is the hardest dinner to plan all year — the group is bigger, the rooms book up first, and half the places you love are closed on the night you want. So I picked six spots that are actually doing something for the holidays: a Christmas menu, a holiday party room, or a room that decorates for December. Every one of them is highly rated, built for a group, and independent and local. Prices and hours below are from the restaurants' own pages as of early December — confirm before you go, because holiday hours change and the Christmas menus are one night only.
+</p>
+
+<h2>#1 <a href="https://ocgrub.com/news/the-ranch-restaurant-anaheim">THE RANCH Restaurant</a> (Anaheim)</h2>
+<p>Christmas Eve is the big one here — a four-course prix fixe on Thursday, Dec 24, from 5 to 9 p.m., $175 per person (kids $45), and the regular menu is off that night. It's 4.5 stars across 2,300+ reviews, and the most complete Christmas Eve menu I found in OC this year. The dining room is upscale and grown-up, with a Western touch, and the saloon next door keeps the night going after dinner.</p>
+<p>For the main, the 14-ounce 21-day aged prime rib is the classic Christmas Eve plate, or the 6-ounce peppercorn-crusted Wagyu filet. Save room for the pumpkin bûche de Noël. If you go another night, the 58 oz Cowboy ribeye is the move — it's built for sharing.</p>
+<p>Book on OpenTable for parties of 2 to 8; for a bigger group, call 714-817-4200. Business professional attire. 1025 E Ball Rd, Anaheim.</p>
+
+<h2>#2 <a href="https://ocgrub.com/news/the-cellar-fullerton">The Cellar</a> (Fullerton)</h2>
+<p>The Cellar does an annual Four-Course Christmas Eve Dinner — Dec 24, from 3 to 7 p.m., $132 per person including gratuity, for parties of 1 to 25, with a limited Christmas Eve cocktail menu and a 2-hour dining limit. It's 4.6 stars across 584 reviews, in a candlelit, cave-like dining room under the Villa del Sol.</p>
+<p>The desserts are the tell that they take this seriously: vanilla soufflé with peppermint anglaise, chocolate soufflé with gingerbread anglaise, and espresso panna cotta with candy cane crumble. The room decorates for the holidays too — garlands, lights, and a lit fireplace.</p>
+<p>Start with the lobster bisque, then split the chateaubriand for two. The upstairs private room is the move for the group. 305 N Harbor Blvd, Fullerton.</p>
+
+<h2>#3 <a href="https://ocgrub.com/cities/fullerton/stubriks-steakhouse-bar">Stubrik's Steakhouse</a> (Fullerton)</h2>
+<p>If the plan is a real holiday party — company dinner, big family, the whole crew — Stubrik's is built for it. The mezzanine private dining room seats up to 48, you get exclusive use from 4 p.m. to close with a dedicated server, and you can decorate the space for your occasion. Minimums are $900 Sunday through Thursday and $1,900 Friday and Saturday, plus tax and 20% gratuity.</p>
+<p>It's been a Fullerton favorite for 25+ years — aged steaks, scratch-made comfort food, handcrafted cocktails — and it handles groups without forcing a set menu, which is rarer than it should be.</p>
+<p>Book the mezzanine through their site; for parties of 10 or more, call ahead. 118 E Commonwealth Ave, Fullerton.</p>
+
+<h2>#4 <a href="https://ocgrub.com/news/cha-chas-latin-kitchen-brea">Cha Cha's Latin Kitchen</a> (Brea)</h2>
+<p>The loud, fun pick. Cha Cha's is 4.6 stars on OpenTable across nearly 2,000 reviews, and it takes private parties of 20 to 120. Live music, warm lighting, a room that feels vibrant and festive — and it packs out on holiday nights, New Year's especially.</p>
+<p>Order for the table: crab &amp; shrimp enchiladas, Cha Cha's Fries with chipotle aioli, and a round of margaritas or sangria. Heads up — they add a 20% gratuity automatically for parties of 6 and over.</p>
+<p>Best when the group wants a party, not a quiet dinner. 110 W Birch St, Brea.</p>
+
+<h2>#5 <a href="https://ocgrub.com/news/habana-costa-mesa">Habana</a> (Costa Mesa)</h2>
+<p>Habana is the Christmas Day pick — most places are closed or booked solid, and Habana is running a full three-course Christmas brunch and dinner on Dec 25, $68 per person ($38 for kids), for parties of 2 to 14. Lobster bisque, sea bass à la plancha, ropa vieja, lechon asado, rum pepper shrimp.</p>
+<p>It's 4.1 stars on Yelp across 6,100+ reviews, and recent reviewers say they're all decked out for Christmas. The candlelit patio at The LAB is the room to ask for.</p>
+<p>Ropa vieja first, lechon asado if you're hungry, mojitos all around. 2930 Bristol St, Costa Mesa.</p>
+
+<h2>#6 <a href="https://ocgrub.com/news/lola-gaspar-santa-ana">Lola Gaspar</a> (Santa Ana)</h2>
+<p>The small-group pick. Lola Gaspar is a Michelin Bib Gourmand in the historic Santora Building, 4.0 stars on Yelp across 1,900+ reviews, and it's built for a group that wants drinks and small plates instead of a formal sit-down. They've hosted a Christmas cocktail party before — check their Instagram for this year's date.</p>
+<p>Bluefin tuna tostadas, bacon-wrapped dates, chile relleno, and the margaritas. The room is cozy, the menu is made for sharing, and that's exactly what a holiday night with friends should be.</p>
+<p>Walk-in friendly and good for groups, but it's a small room — get there early in December. 211 W 2nd St, Santa Ana.</p>
+
+<h2>Final Thoughts</h2>
+<p>Book now — the Christmas Eve menus are one night only, and the rooms that actually fit a group go first. If I had to pick one night for the whole crew, it's THE RANCH on Christmas Eve or The Cellar if you want something smaller and more candlelit. And if the group just wants to celebrate without the formality, Cha Cha's or Lola Gaspar will do it better than anywhere else on this list.</p>
+<p>All six of these are independent and local — that's the whole point of this site. If you go to one of them, tell them OCGrub sent you, and let me know how it was. I'm already working on the next list.</p>
+
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+
+
+
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+    </div>
+  </div>
+
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
