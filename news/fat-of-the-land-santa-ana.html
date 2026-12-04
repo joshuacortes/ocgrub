@@ -101,7 +101,6 @@ body {
   align-items: center;
 }
 
-/* MOBILE NEWS BUTTON */
 .mobile-news-btn {
   font-size: 14px;
   font-weight: 600;
@@ -114,7 +113,7 @@ body {
   margin-right:10px;
 }
 
-/* HAMBURGER BUTTON */
+/* HAMBURGER */
 .oc-menu-btn {
   display: flex;
   flex-direction: column;
@@ -171,12 +170,10 @@ body {
   margin-top: 10px;
 }
 
-/* ACTIVE CLASS FOR MOBILE MENU */
 #ocMobileMenu.active {
   transform: translateX(0);
 }
 
-/* RESPONSIVE */
 @media (max-width: 900px) {
   .oc-desktop-nav,
   .oc-cta {
@@ -248,6 +245,68 @@ body {
 .article-wrap h2 {
   margin-top: 24px;
 }
+
+/* FOOTER */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+}
+
+.footer-micro {
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 20px;
+}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
      crossorigin="anonymous"></script>
@@ -258,7 +317,6 @@ body {
   <div class="container">
     <a href="/" class="oc-logo">OCGrub</a>
 
-    <!-- DESKTOP NAV -->
     <nav class="oc-desktop-nav">
 <a href="/groups">Group Picks</a>
 
@@ -271,19 +329,15 @@ body {
       
     </nav>
 
-    <!-- CTA BUTTONS -->
     <div class="oc-cta">
       <a href="/newsletter/" class="btn-outline">Newsletter</a>
       <a href="/get-featured/" class="btn-primary">Get Featured</a>
     </div>
 
-    <!-- MOBILE BUTTONS -->
     <div class="mobile-header-buttons">
       <a href="/news/" class="mobile-news-btn">News</a>
       <div class="oc-menu-btn" id="mobileMenuBtn">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </div>
     </div>
   </div>
@@ -306,11 +360,8 @@ body {
 </div>
 
 <script>
-const mobileMenu = document.getElementById('ocMobileMenu');
-const mobileBtn = document.getElementById('mobileMenuBtn');
-
-mobileBtn.addEventListener('click', () => {
-  mobileMenu.classList.toggle('active');
+document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+  document.getElementById('ocMobileMenu').classList.toggle('active');
 });
 </script>
 
@@ -363,10 +414,8 @@ Phone: (714) 486-2372
   
   <footer class="oc-footer">
   <div class="footer-container">
-    <!-- LOGO -->
     <a href="/" class="footer-logo">OCGrub</a>
 
-    <!-- QUICK LINKS -->
     <div class="footer-links">
 <a href="/groups">Group Picks</a>
 
@@ -375,160 +424,23 @@ Phone: (714) 486-2372
       
       
       
-      
       <a href="/about">About</a>
 <a href="/contact">Contact Us</a>
 <a href="/news/">News</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/terms/">Terms</a>
     </div>
 
-    <!-- CTA BUTTONS -->
-    <div class="footer-cta">
+    <div>
       <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
       <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
     </div>
-
-    <!-- SOCIAL ICONS -->
-    <div class="footer-social">
-      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
-      <a href="https://x.com/ocgrub" title="X.com">X</a>
-    </div>
   </div>
 
-  <!-- MICRO COPYRIGHT -->
   <div class="footer-micro">
     &copy;2026 OCGrub. All rights reserved.
   </div>
 </footer>
 
-<style>
-/* FOOTER STYLES */
-.oc-footer {
-  background: #f9fafb;
-  border-top: 1px solid #e2e8f0;
-  padding: 40px 16px 20px;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #1f2937;
-}
 
-.footer-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 20px;
-  align-items: flex-start;
-}
-
-/* LOGO */
-.footer-logo {
-  font-weight: 700;
-  font-size: 20px;
-  text-decoration: none;
-  color: #1f2937;
-}
-
-/* QUICK LINKS */
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-}
-
-.footer-links a {
-  color: #4b5563;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.footer-links a:hover {
-  color: #1f2937;
-}
-
-/* CTA BUTTONS */
-.footer-cta {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-top: 10px;
-}
-
-.footer-btn-primary,
-.footer-btn-outline {
-  text-decoration: none;
-  border-radius: 8px;
-  padding: 8px 14px;
-  font-weight: 600;
-  font-size: 14px;
-  white-space: nowrap;
-}
-
-.footer-btn-primary {
-  background: #ff6b35;
-  color: #ffffff;
-}
-
-.footer-btn-outline {
-  border: 1px solid #d1d5db;
-  background: transparent;
-  color: #1f2937;
-}
-
-/* SOCIAL ICONS */
-.footer-social {
-  display: flex;
-  gap: 12px;
-  margin-top: 16px;
-}
-
-.footer-social a {
-  display: inline-block;
-  width: 32px;
-  height: 32px;
-  background: #e5e7eb;
-  border-radius: 50%;
-  color: #1f2937;
-  font-weight: bold;
-  text-align: center;
-  line-height: 32px;
-  text-decoration: none;
-  font-size: 14px;
-  transition: background 0.2s;
-}
-
-.footer-social a:hover {
-  background: #ff6b35;
-  color: #ffffff;
-}
-
-/* MICRO COPYRIGHT */
-.footer-micro {
-  max-width: 1200px;
-  margin: 20px auto 0 auto;
-  font-size: 12px;
-  color: #9ca3af; /* light gray */
-  text-align: center;
-}
-
-/* RESPONSIVE */
-@media (max-width: 900px) {
-  .footer-container {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .footer-links {
-    gap: 12px;
-  }
-  .footer-cta {
-    gap: 10px;
-  }
-  .footer-social {
-    gap: 10px;
-  }
-}
-</style>
   
   
 </html>
