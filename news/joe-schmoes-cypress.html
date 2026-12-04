@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Joe Schmoe's in Cypress Is Where the Chili Cheese Dog Meets Nashville Hot Chicken</title>
+    <meta name="description" content="Joe Schmoe's on Ball Road in Cypress has been slinging chili cheese dogs, Nashville hot chicken, and hand-scooped frozen custard since 2013 — here's what to order and where to park.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-joe-schmoes-cypress-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Joe Schmoe's</h1>
+    <p>Chili cheese dogs, Nashville hot chicken, and frozen custard in a brick-walled Cypress hangout.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>I walked into <strong>Joe Schmoe's</strong> expecting a hot dog stand and found something better: a brick-walled, TV-lined Cypress hangout that's been doing this since 2013, when founder Mike opened it as an old-fashioned dog joint and then just kept adding things he loved — a fresh-ground burger inspired by a classic Long Beach spot, Nashville hot chicken in 2017, Texas-style barbecue in the evenings, and hand-scooped frozen custard for dessert. It's the kind of place where you order at the counter, the food lands fast, and somebody at the next table is watching the game.</p>
+<p>Google has it at 4.5 stars with more than 1,300 reviews, and the regulars treat it like their neighborhood clubhouse — it was even named a 2026 Nextdoor Fave. It's casual in the best way: two indoor seating sections, a small shaded patio with misters for the hot days, and a 60-person back room with a roll-down glass garage door for private parties.</p>
+<h2>Where to Find It</h2>
+<p><strong>Joe Schmoe's</strong><br>
+5123 Ball Rd, Cypress, CA 90630<br>
+Phone: (714) 527-4310
+</p>
+<iframe src="https://www.google.com/maps?q=5123%20Ball%20Rd%2C%20Cypress%2C%20CA%2090630&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Joe Schmoe's"></iframe>
+<p>Parking is the easy part, mostly. It's a strip-mall lot right in front of the restaurant, free, and reviewer after reviewer says there's plenty of it — one Google reviewer put it plainly: "plenty of parking in the free lot next to it." The one honest caveat comes from a TripAdvisor regular who found a spot on both of his trips but could see peak times getting tight, and another visitor once bailed on a weekend lunch when the line stretched out the door in near-100-degree heat. My read: weekday lunch is a breeze, weekend lunch can fill up, but nobody's circling the block for twenty minutes.</p>
+<h2>Hours</h2>
+<ul><li>Monday - Sunday: 11:00 AM - 8:30 PM</li></ul>
+<p>Those are the hours on the restaurant's own site. Google lists an 8:00 PM close and one aggregator says 9:00, so the exact closing time is a little fuzzy depending on where you look — the 8:30 on joeschmoes.com is what I'm going with. The BBQ menu runs Thursday through Saturday from 4:00 PM until close, which is the evening move.</p>
+<h2>What to Order</h2>
+<p>Start with the <strong>Chili Cheese Dog</strong> — that's the one in the photo, chili and melted cheddar and diced onions piled on an all-beef dog, and it's the order that made the place. Then the <strong>Nashville Hot Chicken Sandwich</strong>, which reviewers call legitimately spicy and genuinely good — start mild and work your way up, per the people who've been through the heat levels. The <strong>onion rings</strong> get their own fan club; one reviewer called them the best crunchy onion rings ever and said they were still crunchy two hours later.</p>
+<p>On pricing, this is still cheap-eats territory for what you get. The menu lists the <strong>Prime BBQ Bacon Cheeseburger</strong> at $12.75, the <strong>Smoked Turkey Melt</strong> at $14.95, the <strong>Po Boy Fried Fish Sandwich</strong> at $14.40, and the <strong>Reuben</strong> at $17.50, and you can make most mains a combo by adding a side and a drink. The <strong>Mac N' Cheese Dog</strong> — bacon-wrapped, if you go that route — and the <strong>Irish Nachos</strong> are the other two orders I keep hearing about, and the <strong>smoked prime tri-tip sandwich</strong> with melted cheese and horseradish is the sleeper pick. Finish with the hand-scooped frozen custard; the <strong>Peach Cobbler Sundae</strong> is the one a regular raved about after a pulled pork combo. One fair warning from the reviews: the regular fries divide people — some call them soggy — so I'd get the tater tots or the onion rings as the side.</p>
+<h2>Why I Like It</h2>
+<p>It doesn't try to be one thing. A hot dog joint that also does a serious burger, a real Nashville hot chicken sandwich, evening barbecue, and frozen custard could easily feel scattered, but here it feels like a place run by a guy who kept adding the food he personally wanted to eat. The room helps — brick walls, sports on the TVs, a Nashville-music vibe, and staff the regulars know by name. It's the rare Cypress spot that works for a quick lunch, a family dinner, and a birthday with twenty of your closest friends.</p>
+<h2>Best Time to Go</h2>
+<p>Weekday lunch after 1:00 PM, when one reviewer walked right up and ordered with no line at all. Thursday through Saturday after 4:00 PM is when the BBQ menu comes out — brisket, pulled pork, ribs — and that's the version of Joe Schmoe's I'd bring a hungry friend to. I'd skip the peak weekend lunch rush in the summer heat unless you don't mind a line.</p>
+<h2>Final Thoughts</h2>
+<p>If you're in Cypress and want straightforward American comfort food done with real care, Joe Schmoe's is the stop. Get the chili cheese dog, get the onion rings, save room for the custard, and sit on the patio if the misters are going. It's been doing this since 2013 for a reason.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>

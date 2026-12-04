@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Mama's on 39 in Huntington Beach Is the Brunch Table That Feels Like Home</title>
+    <meta name="description" content="Mama's Comfort Food & Cocktails on Beach Boulevard in Huntington Beach piles up chicken and waffles, steak benedict, and bottomless mimosas — with a dog-friendly patio and a daily happy hour.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-mamas-on-39-huntington-beach-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Mama's Comfort Food &amp; Cocktails</h1>
+    <p>Chicken and waffles, steak benedict, and bottomless mimosas on Beach Boulevard — the HB brunch table I keep coming back to.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p><strong>Mama's Comfort Food &amp; Cocktails</strong> — the place most of Huntington Beach still calls <strong>Mama's on 39</strong> — is the big, warm, slightly loud dining room on Beach Boulevard where the portions are enormous, the mimosas are bottomless, and the servers remember you. It's built on family recipes, the ones from Mama's kitchen, "our home's heart," and the menu reads like it: chicken and waffles, steak benedict, a loaded biscuit skillet, a Monte Cristo that looks like dessert. Yelp has it at 4.4 stars across more than 6,000 reviews, and families have been coming for over a decade — one reviewer wrote that they've been regulars since it was still called Mama's on 39.</p>
+<p>The room is wide and open, sports-bar energy with plenty of TVs, a dog-friendly patio, live music, and arcade machines for the kids. It's a brunch spot, a lunch spot, a dinner spot, and a happy-hour spot, and it does all four without feeling like it's trying too hard at any of them.</p>
+<h2>Where to Find It</h2>
+<p><strong>Mama's Comfort Food &amp; Cocktails</strong> (Mama's on 39)<br>
+21022 Beach Blvd, Huntington Beach, CA 92648<br>
+Phone: (714) 374-1166
+</p>
+<iframe src="https://www.google.com/maps?q=21022%20Beach%20Blvd%2C%20Huntington%20Beach%2C%20CA%2092648&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Mama's Comfort Food &amp; Cocktails"></iframe>
+<p>Parking is another one where the reviews tell two stories, and the newer one wins. An October 2026 reviewer wrote, "Of course I noticed at first theres lots of parking lol. I love that!" TripAdvisor lists parking as available, and the lot is right there on Beach Boulevard. But an older TripAdvisor review from 2018 said "parking is difficult," so the honest version is: the lot is big and the recent reports are good, but on a packed weekend brunch it can still feel tight. The other thing to know is the wait — weekend brunch runs 20 to 40 minutes (one Saturday party of seven waited about 35), but there's an online waitlist, and one reviewer checked in online and was seated in five minutes. Use the waitlist. That's the whole trick.</p>
+<h2>Hours</h2>
+<ul><li>Sunday - Thursday: 8:30 AM - 9:00 PM</li><li>Friday - Saturday: 8:30 AM - 10:00 PM</li></ul>
+<p>Open daily from 8:30 in the morning, later on Friday and Saturday nights. Happy hour runs daily from 2:00 to 5:00 PM.</p>
+<h2>What to Order</h2>
+<p>The <strong>Mama's Famous Chicken 'n Waffle</strong> is the plate in the photo and the order I'd start with — fried chicken on a waffle with syrup pouring over the top, and a Bloody Mary next to it if you're doing brunch properly. The <strong>Steak Benny</strong> is the other signature: poached eggs and hollandaise over steak on an English muffin, with home fries. And <strong>Lori's Monte Cristo</strong> is the one that stops the table — it looks like dessert, it's served hot, savory with a touch of sweetness, and reviewers keep ordering it again.</p>
+<p>On pricing, the portions are the story: the delivery menu lists the chicken and waffle at $27.13, the <strong>Loaded Biscuit Skillet</strong> at $26.39, the steak benny at $26.99, and the <strong>Hash-a-Burrito</strong> at $20.99 — not cheap, but reviewers keep saying the prices match the size of the plates, and plenty of people share. The specials are where the value hides: Monday is fried chicken for $15.99 after 4:00 PM, Tuesday is a burger and a drink for $15.99, Wednesday is pasta night at $10.99 with half-off wine, Thursday kids 12 and under eat free, and Friday is steak night — hanger at $19.99, rib eye at $24.99, after 4:00 PM. Bottomless mimosas run about $19.99 for 90 minutes with an entree, according to one recent reviewer — though a Q&amp;A answer puts them at $25, so the exact number seems to move. Other dishes reviewers keep naming: the <strong>Korean BBQ Tater Tots</strong>, the <strong>Cereal Battered Brioche French Toast</strong>, the <strong>Cinnamon Roll French Toast</strong>, the <strong>Florentine Scramble</strong>, the <strong>Wedge Salad</strong> ("omg the bacon"), the <strong>Meatloaf Sam-wich</strong>, and the <strong>Chicken Posole Soup</strong>, which one DoorDash reviewer said comes in a bowl closer to two bowls anywhere else.</p>
+<h2>Why I Like It</h2>
+<p>Because it feels like a family restaurant in the old sense — not a concept, a place where the recipes came from somebody's actual mother and the servers have been there long enough to be named in the reviews. Maddie, Caylie, Alicia, Holly — reviewers name them like friends. The food is generous to a fault, the cocktails are real cocktails (the Mama Mary gets named more than once), and the dog-friendly patio means nobody in the family gets left behind. I'd bring my parents for breakfast, my friends for bottomless mimosas, and my kids for the arcade machines — and all of us would order something different and all of us would be happy.</p>
+<h2>Best Time to Go</h2>
+<p>Weekday breakfast, when it's calm and the service is fast and you can actually hear yourself think. Happy hour, daily from 2:00 to 5:00 PM, is the other sweet spot. Weekend brunch is the big draw — and the big wait — so join the online waitlist before you leave the house, and if you show up on a Sunday morning in your pajamas, one reviewer says you get 20% off. That's the kind of detail that tells you everything about this place.</p>
+<h2>Final Thoughts</h2>
+<p>Mama's is the Huntington Beach table I'd send anyone to first — big plates, real comfort food, cocktails that mean it, and a room that welcomes everybody from dogs to kids to a party of forty. Get the chicken and waffles, get the steak benny if you're a benedict person, join the waitlist before you drive over, and don't skip the blueberry muffins if they come to the table warm.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>

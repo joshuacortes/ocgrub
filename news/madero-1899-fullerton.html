@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Madero 1899 in Downtown Fullerton Is the 1899 Cantina With the Margarita Flight</title>
+    <meta name="description" content="Madero 1899 — the old Matador Cantina in an 1899 brick building on Harbor — pours $14 margaritas, runs $2.75 Taco Tuesdays, and stays open past midnight on weekends.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-madero-1899-fullerton-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Madero 1899</h1>
+    <p>The old Matador Cantina, renamed — margaritas, $2.75 Taco Tuesdays, and late nights in an 1899 brick building.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>If you've been going to <strong>Matador Cantina</strong> for years, you already know this place — it just has a new name. <strong>Madero 1899</strong> is the same team, the same kitchen, and the same 1899 brick building on Harbor Boulevard in downtown Fullerton, renamed to nod to the building's history. It's been part of the downtown scene for 15 years, it's a back-to-back Golden Foodie Awards winner for Best Mexican Restaurant, and its margarita was voted the best in Orange County. Yelp has it at 4.1 stars across about 3,500 reviews.</p>
+<p>The room is half the reason to come: one of the oldest buildings in Fullerton, with century-old red brick walls, candle lighting, a huge wooden bar, leather half-moon banquettes, and red chandeliers. By day it's a family-friendly cantina; after 9:00 PM on the weekends it turns into more of a late-night scene, DJ and all. I love a restaurant that can be both things without apologizing for either.</p>
+<h2>Where to Find It</h2>
+<p><strong>Madero 1899</strong> (formerly Matador Cantina)<br>
+111 N Harbor Blvd, Fullerton, CA 92832<br>
+Phone: (714) 871-8226
+</p>
+<iframe src="https://www.google.com/maps?q=111%20N%20Harbor%20Blvd%2C%20Fullerton%2C%20CA%2092832&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Madero 1899"></iframe>
+<p>Parking is downtown Fullerton parking, which means it's a story with two sides, and I'll give you both. The good side: there's a free public lot right out the back door — one Yelp regular answered the parking question exactly that way, "lots of spots every time I've been there" — and the rear entrance off Commonwealth Avenue is the way in. OpenTable says the same thing: free public parking in city lots, plus street parking. The other side: one TripAdvisor reviewer called parking "a challenge, but not impossible," and on a busy downtown night you'll feel that. My take: come in the back way off Commonwealth, use the city lot, and don't circle Harbor hoping for a street spot that isn't coming.</p>
+<h2>Hours</h2>
+<ul><li>Monday: 11:30 AM - 9:00 PM</li><li>Tuesday: 11:30 AM - 1:30 AM</li><li>Wednesday: 11:30 AM - 9:00 PM</li><li>Thursday: 11:30 AM - 1:30 AM</li><li>Friday: 11:30 AM - 1:30 AM</li><li>Saturday: 10:00 AM - 1:30 AM</li><li>Sunday: 10:00 AM - 9:00 PM</li></ul>
+<p>Those are Yelp's hours, and TripAdvisor matches them. The late nights are the thing to know — Tuesday, Thursday, Friday, and Saturday they stay open until 1:30 AM — though other listings disagree: Google has Tuesday closing at 10:00 PM and the late nights at 1:45 AM, and one aggregator lists 11:00 PM closes. If you're planning a late-night run, the 1:30 AM figure is the one Yelp and TripAdvisor agree on.</p>
+<h2>What to Order</h2>
+<p>Start with the <strong>Cantina Rolls</strong> — Mexican eggrolls stuffed with ground beef, cabbage, carrots, black beans, and oaxaca cheese, with sweet citrus sauce and chipotle ranch — they're the shared plate every table seems to order. The <strong>Carnitas</strong> is the signature: crispy pork tossed in a blood orange Mexican Coke glaze, with cilantro lime rice, refried beans, pico de gallo, and your choice of tortillas. And the <strong>Matador Taco Combo</strong> is the move if you can't decide — a flour tortilla with refried beans and melted oaxaca wrapped around a crispy taco, with lettuce, pico, guacamole, and cotija, plus soup or salad.</p>
+<p>On pricing, the drinks are where the value is clearest. The official cocktail menu has every margarita at $14 — the house <strong>Madero</strong>, the <strong>Skinny</strong>, the <strong>Paleta-Rita</strong> with its watermelon popsicle and chamoy-tajin rim, the <strong>Cucumber</strong>, the <strong>Pineapple King</strong> — and the rotating <strong>Margarita Flight</strong> (four handcrafted margaritas) is $26. Tequila flights run $14 to $18. Taco Tuesday is the real deal: tacos at $2.75 (carne asada, grilled chicken, shredded pork, or soyrizo), specialty tacos at $3.75, and the house margarita at $6. Happy hour runs Sunday through Friday, 2:00 to 6:00 PM, with the food at $9 — small nachos, cantina rolls, cotija garlic fries, the Madero taco, tres street tacos — plus $6 wells, $6 Mexican drafts, and $8 house wines. Lunch plates like the torta ($9) and carnitas ($10) come from menu aggregators rather than the official site, so treat those as the ballpark, not gospel. For brunch, the <strong>Huevos Rancheros</strong> and the <strong>Matador Omelet</strong> are the orders, and the <strong>Birria</strong> and <strong>Buffalo Fried Chicken</strong> tacos are the ones regulars are obsessed with right now.</p>
+<h2>Why I Like It</h2>
+<p>It's the rare downtown spot that's genuinely good at three different jobs: a lunch counter with $9 plates, a margarita bar with a tequila list worth studying, and a late-night room that stays open until 1:30 AM when most of Fullerton has gone home. The building gives it a soul no new build can fake, and the fact that the same team just renamed it instead of selling it says a lot. I'd bring a date for happy hour, a group for Taco Tuesday, and my parents for Sunday brunch — and all three visits would feel like different restaurants.</p>
+<h2>Best Time to Go</h2>
+<p>Taco Tuesday from 2:00 PM, when the $2.75 tacos and $6 house margaritas make it the best deal in downtown Fullerton. Happy hour, Sunday through Friday from 2:00 to 6:00 PM, is the other window — $9 plates and $6 drafts in that brick room is a hard combination to beat. Weekend brunch runs Saturday and Sunday from 9:00 AM, and if you want the late-night scene, Thursday through Saturday after 10:00 PM is when the DJ starts and the room shifts gears.</p>
+<h2>Final Thoughts</h2>
+<p>Same cantina, new name, same reason to go. Get the cantina rolls, get the carnitas, get a margarita flight if you're with people you like, and come in the back way off Commonwealth so parking doesn't eat your evening. Fifteen years in, Madero 1899 is still downtown Fullerton's Mexican restaurant.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>
