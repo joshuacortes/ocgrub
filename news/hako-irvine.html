@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Hako's Cheese Tonkatsu Is the Crispy, Gooey Reason Irvine Lines Up on Irvine Boulevard</title>
+    <meta name="description" content="Hako in Irvine's Northwood Town Center fries its katsu to order with a three-tier panko crust and never-frozen pork — here's the cheese tonkatsu, the curry, and the rolls worth ordering.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-hako-irvine-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Hako</h1>
+    <p>A katsu specialist in Northwood Town Center — shatteringly crisp cutlets, a cheese pull worth the wait, and dragon rolls on the side.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>I went to <strong>Hako</strong> because I kept hearing the same thing from different people: the cheese tonkatsu has a cheese pull you have to see, and the katsu itself is the crispiest in Irvine. They weren't exaggerating. The cutlet arrives sliced open on a little wire rack so the crust stays crisp, the cheese still melting out of the middle, with a mound of shredded cabbage, rice, and katsu sauce alongside. It's the kind of plate that makes the whole table go quiet for a minute.</p>
+<p>Hako has been here since 2018, a single-location shop in Northwood Town Center, and Yelp's own 2025 Top 100 Places to Eat in Orange County put it at #3 — the highest-ranked Irvine spot on the list. The house line is that nothing is ever frozen: the katsu comes from what they call the most prestigious farms in America, the three-tier panko is sourced locally, and the frying oil is imported from Japan. You can taste the fussiness in the crust — light, shatteringly crisp, and not at all greasy.</p>
+<h2>Where to Find It</h2>
+<p><strong>Hako</strong><br>
+4790 Irvine Blvd, Ste 103, Irvine, CA 92620<br>
+Phone: (714) 389-4202<br>
+</p>
+<iframe src="https://www.google.com/maps?q=4790%20Irvine%20Blvd%2C%20Ste%20103%2C%20Irvine%2C%20CA%2092620&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Hako"></iframe>
+<p>It's in Northwood Town Center, at Irvine Boulevard and Yale, and parking is the easy part of the visit — one recent reviewer put it simply: "PARKING: Lots." The center's shared lot is big and free, and I pulled straight in even on a Saturday. The room itself is small and casual, counter-service friendly, and they run a Yelp waitlist, which is worth joining before you drive over on a weekend.</p>
+<h2>Hours</h2>
+<ul><li>Monday - Thursday: 11:00 AM - 9:00 PM</li><li>Friday - Sunday: 11:00 AM - 9:30 PM</li></ul>
+<p>They open at 11:00 every day, and the kitchen stays open until 9:00 on weeknights and 9:30 on weekends.</p>
+<h2>What to Order</h2>
+<p>Order the <strong>Cheese Tonkatsu</strong> first — that's the move. It's a pork loin cutlet stuffed with mozzarella, fried until the outside shatters and the cheese pulls apart in strings when you lift a piece. Reviewers keep calling the cheese pull phenomenal, and the pork itself stays warm, tender, and juicy inside. The <strong>Hako Tonkatsu</strong> is the house best-seller if you want the classic: a plain pork loin cutlet, same crisp crust, same plate of rice, cabbage salad, katsu sauce, and pickled radish. The <strong>Curry Tonkatsu</strong> swaps in a side of Japanese curry — even the mild has a little kick, reviewers warn — and the <strong>Fish Katsu</strong> is the sleeper pick, big tender pieces that regulars swear by. The <strong>Chicken Katsu</strong> and <strong>Hamburg Beef Katsu</strong> round out the cutlet lineup, and if you want to branch out, the <strong>Crunch Dragon Roll</strong> and the <strong>Nabeyaki Udon</strong> ($15.95, with shrimp tempura, a poached egg, fish cake, and fried tofu) are both well-liked.</p>
+<p>On pricing, the katsu plates run about $19 to $22 depending on where you look — the in-house menu lists the chicken and Hako tonkatsu at $18.99 and the curry, cheese, and fish at $20.99, while the delivery apps show the same plates a couple of dollars higher. One honest note from the reviews: the miso soup divides people — some find it watered down — so don't judge the place by the soup. Judge it by the cutlet, which is consistently the thing people rave about, and by the portions, which reviewers keep calling huge. One regular said a single order lasted them two meals.</p>
+<h2>Why I Like It</h2>
+<p>I like that Hako does one thing and refuses to do it halfway. It's a katsu shop that treats the crust like a craft — the batter, the panko, the oil, the farms — and then backs it up with a menu that has just enough range (curry, rolls, udon) that you can bring someone who isn't in a cutlet mood. The room is unpretentious, the staff is fast, and the food comes out hot and loud-crisp. It's the rare Irvine spot that feels like a neighborhood favorite and a destination at the same time.</p>
+<h2>Best Time to Go</h2>
+<p>Weekday lunch is my pick — you walk right in, order at the counter, and you're eating in minutes. Weekend evenings are the busy time: one Saturday reviewer waited about 15 minutes for a table even when the room was only a quarter full, so join the Yelp waitlist before you leave the house. Either way, come hungry — the portions are generous enough that leftovers are a real possibility.</p>
+<h2>Final Thoughts</h2>
+<p>If you're anywhere near Northwood and you love crispy things, Hako is the stop. Get the cheese tonkatsu, add a curry on the side if you're feeling bold, and save room for a dragon roll. It's the kind of place that makes you wonder why more restaurants don't just pick one thing and do it this well.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>

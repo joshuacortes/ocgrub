@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Isla Cuban-Latin Kitchen Turns La Palma Into a Rum Bar With Live Music and Mofongo</title>
+    <meta name="description" content="Isla in La Palma is a family-run Cuban-Latin rum bar built around Señora Deysi's cooking — mofongo, rabo encendido, live music, and flan made fresh daily.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-isla-cuban-latin-kitchen-la-palma-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Isla Cuban-Latin Kitchen &amp; Rum Bar</h1>
+    <p>A family-owned Cuban-Latin rum bar in La Palma — loud, warm, and built around Señora Deysi's mofongo.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>I walked into <strong>Isla Cuban-Latin Kitchen &amp; Rum Bar</strong> on a Friday night and the room was already loud in the best way — live music from the corner, the smell of garlic and roast pork coming off the kitchen, and a dining room full of people who clearly weren't here for the first time. It's a family-owned Cuban-Latin restaurant built around the cooking of the family's matriarch, Señora Deysi, who they call their Guru of Sazon — and you can taste the family recipes in everything, from the mofongo to the flan they make fresh in house every day.</p>
+<p>Isla opened in August 2019 in a La Palma office-park plaza, and it's become one of the most-loved Cuban spots in the county: 4.5 stars across more than 2,600 Yelp reviews, a full bar, live music on weekends, and a menu that pulls from Cuba, the Dominican Republic, Puerto Rico, and Mexico. It's the kind of place where the owner comes to your table — one reviewer met Deysi herself after a mix-up with the yuca cheese balls, and she apologized in person.</p>
+<h2>Where to Find It</h2>
+<p><strong>Isla Cuban-Latin Kitchen &amp; Rum Bar</strong><br>
+30 Centerpointe Dr, Ste 12, La Palma, CA 90623<br>
+Phone: (714) 735-8597<br>
+</p>
+<iframe src="https://www.google.com/maps?q=30%20Centerpointe%20Dr%2C%20Ste%2012%2C%20La%20Palma%2C%20CA%2090623&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Isla Cuban-Latin Kitchen &amp; Rum Bar"></iframe>
+<p>It's tucked into the Centerpointe office plaza off Orangethorpe, and parking is the easy part: there's a free public lot right there with plenty of spaces, and reviewers consistently call parking plentiful. The room has a patio, a full bar, and a stage corner for the live bands — and on Friday and Saturday nights it gets loud, which is half the point. Reservations are a good idea on weekends; reviewers keep saying to book ahead, and the Yelp waitlist is there if you didn't.</p>
+<h2>Hours</h2>
+<ul><li>Monday - Thursday: 11:30 AM - 9:00 PM</li><li>Friday - Saturday: 11:30 AM - 12:00 AM</li><li>Sunday: 11:30 AM - 9:00 PM</li></ul>
+<p>They open at 11:30 every day and stay open until midnight on Friday and Saturday, when the live music is going. One note: a couple of listing sites still show Monday as closed, but Yelp and Google both list Monday open 11:30 to 9:00 — that's the current schedule.</p>
+<h2>What to Order</h2>
+<p>Order the <strong>Mofongo</strong> first — it's the dish the room is built around. A big cylinder of mashed green plantain mixed with garlic and pork rinds, topped with your choice of protein; the pork mofongo is the one in all the photos, a tall mound of shredded roast pork over the plantain with a little orchid on top. Reviewers keep calling it gigantic and the thing to get, though one honest note: if you're used to soft, sweet plantains, this isn't that — it's savory, garlicky, and dense. The <strong>Rabo Encendido</strong> ($24) is the other must-order: beef oxtail in olive oil, garlic, and creole sauce, and reviewers give it two thumbs up. The <strong>Bistec Encebollado</strong> ($28) is steak smothered in onions, the <strong>Camarones al Ajillo</strong> ($26) is garlic shrimp that OpenTable reviewers call excellent, and the <strong>Lechon Asado</strong> ($26) is traditional roast pork marinated 48 hours in Cuban garlic mojo. Start with the <strong>Empanadas</strong> ($14) and the <strong>Yuca Cheese Balls</strong> ($10), and if you're with a group, the <strong>Isla Sample Platter</strong> ($50) covers the greatest hits. The <strong>El Cubano</strong> sandwich has its own fan club — one reviewer wrote "the perfect Cuban sandwich does exist."</p>
+<p>On pricing, most entrées run $20 to $28, the sample platter is $50, and cocktails run $12 to $14 — the <strong>El Varadero de Cuba</strong> ($14) and <strong>La Boricua</strong> ($12) are the house signatures, and there's a rum flight if you want to taste around. Desserts are $10 or under: the <strong>Arroz con Leche</strong> ($10) and the flan are made fresh daily, and the family says your meal is incomplete without one of them. A few reviewers call the prices a little high for the room, and one recent diner was told tables turn after 90 minutes on a busy night — so treat it as a lively night out, not a place to camp for three hours, and you'll have a great time.</p>
+<h2>Why I Like It</h2>
+<p>I like that Isla feels like a family party you got invited to. The room is warm and a little chaotic, the music is live, the portions are generous, and the food tastes like someone's grandmother is in the kitchen — because, in a sense, she is. It's also one of the only places in OC where you can get Dominican, Cuban, and Puerto Rican dishes on the same menu, done by the same family, with a rum bar to match. Bring someone who likes to eat with their hands, dance a little, and order dessert.</p>
+<h2>Best Time to Go</h2>
+<p>Friday or Saturday night is the full experience — live music, a full bar, the room at its loudest — but book ahead, because that's when it fills up and the 90-minute table turn kicks in. Weekday lunch is the calmer move: same menu, same mofongo, a fraction of the noise, and an easy in-and-out. Either way, don't show up starving without a reservation on a weekend.</p>
+<h2>Final Thoughts</h2>
+<p>If you want a night out that actually feels like a night out, Isla is the stop. Get the mofongo, add the oxtail, order a rum cocktail, and save room for the arroz con leche. It's the loudest, warmest room on this list, and it's the one I'd bring a group to first.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>
