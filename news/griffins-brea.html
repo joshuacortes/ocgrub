@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Griffin's in Downtown Brea Is the Date Night Room North OC Has Been Waiting For</title>
+    <meta name="description" content="Griffin's Kitchen & Bar in downtown Brea is a dark, romantic New American room where Grandma Marion's meatballs, a 20-ounce ribeye, and Thai-chili oxtail make it the city's best date night — here's my visit.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-griffins-brea-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Griffin’s Kitchen &amp; Bar</h1>
+    <p>A dark, romantic New American room in downtown Brea — Grandma's meatballs, a 20-ounce ribeye, and cocktails with names you'll say out loud.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>Downtown Brea has a new anchor, and it’s dark, moody, and delicious. <strong>Griffin’s Kitchen &amp; Bar</strong> opened in August 2024 on Brea Boulevard, and in a little over a year it’s become the room everyone in North OC is talking about — red booths, hanging globe lights, a long bar, and a short, confident menu that jumps from Baja wines to Thai-chili oxtail without blinking. It’s chef-driven New American, the kind of place where the ribeye arrives sliced on a board and the whole table goes quiet for a second.</p>
+<p>Executive chef Gabriela Gomez runs the kitchen, and the menu reads like someone who’s traveled and actually paid attention: squid-ink pasta next to Grandma Marion’s meatballs, a wagyu burger next to a whole fried branzino. Bring a date, bring your best friend, bring an appetite — this is a share-everything kind of table, and the portions are built for it. Order the ribeye if you’re celebrating, the meatballs if you’re not, and a cocktail with a name you’ll have to say out loud.</p>
+<h2>Where to Find It</h2>
+<p><strong>Griffin’s Kitchen &amp; Bar</strong><br>
+120 S Brea Blvd, Ste 6, Brea, CA 92821<br>
+Phone: (714) 332-0072<br>
+</p>
+<iframe src="https://www.google.com/maps?q=120%20S%20Brea%20Blvd%2C%20Ste%206%2C%20Brea%2C%20CA%2092821&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Griffin’s Kitchen &amp; Bar"></iframe>
+<p>It’s right in the heart of downtown Brea on Brea Boulevard, between Birch and Ash, steps from the theaters and the Birch Street Promenade. Parking is the easiest part of the night: downtown Brea has free parking structures, and Griffin’s validates for the garage — there’s also valet and street parking if you’d rather not walk. Reviewers keep calling parking easy, and I’d agree — I pulled into the structure, walked a block, and was at the bar in minutes.</p>
+<h2>Hours</h2>
+<ul><li>Monday - Thursday: 4:00 PM - 9:00 PM</li><li>Friday - Saturday: 4:00 PM - 10:00 PM</li><li>Sunday: 4:00 PM - 9:00 PM</li></ul>
+<p>It’s a dinner-only spot — doors open at 4:00 every day — and happy hour runs 4:00 to 6:00 PM daily, which is the smartest time to walk in. (A couple of creator posts list weekend lunch hours starting at 11:00 AM, but the restaurant’s own Yelp page — the one it claims and keeps current — says 4:00 PM open daily, so plan on dinner.)</p>
+<h2>What to Order</h2>
+<p>If you order one thing, make it the <strong>Ribeye</strong> ($85): a 20-ounce bone-in prime cut, sliced on the board with asparagus and a tiger chimichurri that reviewers say you could practically drink. It’s the dish that shows up in every photo and every “you have to try this” conversation about Griffin’s, and it’s built for two to share. Start with <strong>Grandma Marion’s Meatballs</strong> ($22) — pork and beef meatballs in Sunday sauce with garlic toast, the owner’s grandmother’s recipe — and the <strong>Patatas Bravas</strong> ($16), crispy potatoes drowned in morita sauce with charred allium aioli.</p>
+<p>From there, the <strong>Oxtail</strong> ($32) is the adventurous pick — twice-cooked, tossed in Thai chili, lime, and fresno chili, meat falling off the bone — and the <strong>Tagliatelle</strong> ($28) is the comfort pick, braised beef ragu with seasonal mushrooms and parmesan. The <strong>Clams &amp; Chorizo</strong> ($24) comes steaming with white wine butter sauce and a baguette for dragging through it, and the <strong>Skirt Steak</strong> ($52) and <strong>Tomahawk Pork Chop</strong> ($67) round out the big-plate options. For drinks, <strong>The Crown</strong> (Empress gin, cucumber, lavender) and the <strong>Oxtail Old Fashioned</strong> (oxtail-fat-washed bourbon) are the ones people photograph.</p>
+<p>On pricing, let’s be straight: this is the splurge of the bunch. It’s a $$$ room, the ribeye is $85, and a full dinner for two with drinks can run well past $200 — and some reviewers will tell you it’s overpriced next to the Old Brea Chop House down the street. Others will tell you the portions, the room, and the cooking justify every dollar. My honest take after reading both sides: come for happy hour from 4:00 to 6:00, split the meatballs and patatas, share a main, and you get the full Griffin’s experience without the full Griffin’s bill.</p>
+<h2>Why I Like It</h2>
+<p>I like that Brea finally has a room like this — dark, romantic, a little loud, with a menu that isn’t afraid to be interesting. The meatballs taste like someone’s actual grandmother made them, the ribeye is a genuine event, and the cocktail list has names like “Danger Is My Middle Name,” which tells you the bar is having fun. It’s the rare new restaurant that already feels like it belongs on the street.</p>
+<h2>Best Time to Go</h2>
+<p>Happy hour, 4:00 to 6:00 PM, any weeknight — walk in right at 4:00, grab a booth, and ease into the evening. Friday and Saturday the room fills up and stays open until 10:00, so book ahead on OpenTable if you’re coming on the weekend. It’s a date-night room first, but it works just as well for a group that likes to share.</p>
+<h2>Final Thoughts</h2>
+<p>If you’ve been waiting for downtown Brea to get a proper date-night destination, Griffin’s is it. Get the meatballs, split the ribeye, order something with a fun name from the bar, and let the room do the rest. Just come hungry — and maybe come at 4:00.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>

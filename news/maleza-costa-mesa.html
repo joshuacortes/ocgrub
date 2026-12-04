@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Maleza Is Costa Mesa's New Yurt-Shaped Mexican Room, and the Scallops in the Shell Are the Order</title>
+    <meta name="description" content="Maleza at The CAMP in Costa Mesa is the new Mexico City-inspired room from a Taco María alum — roasted scallops in the shell, Oaxacan masa cornbread, and a mezcal bar inside a yurt. Here's my visit.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-maleza-costa-mesa-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Maleza</h1>
+    <p>A Mexico City-inspired room inside a yurt at The CAMP — roasted scallops in the shell, Oaxacan masa cornbread, and a mezcal bar run by a Taco María alum.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>There’s a yurt at The CAMP in Costa Mesa — a big canvas tent of a dining room, terracotta and dusty cream, with a central bar and gravity windows that open the whole place onto the courtyard — and inside it is the most exciting new Mexican restaurant in Orange County right now. <strong>Maleza</strong> opened in September 2026, and it’s the first standalone restaurant from a concept born inside Drift Palm Springs, run by executive chef Marco Arreguín, who grew up in Santa Ana and was chef de cuisine at Taco María when it earned its Michelin star.</p>
+<p>That lineage matters, because the roasted scallops in the shell here are a deliberate nod to his Taco María days — a Baja-leaning take on oysters Rockefeller — and the masa comes from Grano, the Santa Ana tortillería run by Fonda Moderna. This is Mexico City-inspired cooking built for sharing: crudo, antojitos, big plates off the fire, and an agave-forward cocktail list that OpenTable reviewers keep calling one of the best in the county. Bring the friends who order everything and argue over the last scallop. You’ll want the table by the windows if you can get it.</p>
+<h2>Where to Find It</h2>
+<p><strong>Maleza</strong><br>
+2937 Bristol St, Costa Mesa, CA 92626<br>
+Phone: (714) 617-4145<br>
+</p>
+<iframe src="https://www.google.com/maps?q=2937%20Bristol%20St%2C%20Costa%20Mesa%2C%20CA%2092626&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Maleza"></iframe>
+<p>It’s in the former Native Foods yurt at The CAMP, the eco-friendly shopping center on Bristol Street. Parking is easy — The CAMP has its own free lot right out front, and Maleza offers valet with validation on top of that. The CAMP gets busy on weekend evenings, so the lot can fill, but between the free lot and the valet you’re never circling for long, and the whole center is built for wandering before or after dinner.</p>
+<h2>Hours</h2>
+<ul><li>Monday - Tuesday: Closed</li><li>Wednesday - Sunday: Lunch 11:00 AM - 3:00 PM</li><li>Wednesday - Thursday: Dinner 5:00 PM - 9:00 PM</li><li>Friday - Sunday: Dinner 5:00 PM - 10:00 PM</li><li>Happy Hour: Wednesday - Sunday, 3:00 PM - 5:00 PM</li></ul>
+<p>It’s closed Monday and Tuesday, so plan around that — and note the gap between lunch and dinner, with happy hour bridging the two from 3:00 to 5:00. Yelp lists simpler continuous hours (11:00 AM to 10:00 or 11:00 PM), but the lunch/dinner split above comes from the restaurant’s own opening coverage, and it’s the schedule the kitchen actually runs.</p>
+<h2>What to Order</h2>
+<p>Order the <strong>Roasted Scallops in the Shell</strong> first — butter-garlic scallops served in their shells, the dish every reviewer names and the one the chef built as a tribute to his Taco María days. Then the <strong>Masa Cornbread</strong>, made from Oaxacan green masa with smoked butter and salsa macha; one reviewer called it the best cornbread they’ve ever tasted, and I believe them. The <strong>Masa Dumplings</strong>, filled with adobo-braised beef and salsa verde, are the other must — one OpenTable reviewer just wrote “The dumplings.. WOW!” and left it at that.</p>
+<p>From the crudo side, the <strong>Yellowtail Ceviche</strong> (tomatillo salsa, cucumber, jicama, red onion, serrano) and the <strong>Hamachi Aguachile</strong> with salsa negra are the two that keep getting named, and the oysters come with a housemade hot sauce and jalapeño-cucumber mignonette. For bigger plates, there’s <strong>Branzino Veracruzana</strong> with capers and Castelvetrano olives and an <strong>Eye of Ribeye</strong> with celery root mole, and the <strong>Pork Skirt Al Pastor</strong> is the one to get if you want smoke and fire. Finish with the <strong>Churros</strong> with dulce de leche and espresso ice cream, or the <strong>Horchata Arroz con Leche</strong> with Oaxacan cornmeal crumble. At the bar, the <strong>Durazno</strong> (grilled peach rye whiskey and peach amaro) and the <strong>Beso</strong> (a carrot-washed vesper rework) are the signatures, and there’s a mezcal flight if you want to taste your way through the agave list.</p>
+<p>On pricing, it’s a fair $$ for a chef-driven room: dishes run from about $15 for a single portion up to $70 for the paquetazo family package, and OpenTable pegs the typical spend at $31 to $50 per person. The honest value play is happy hour — Wednesday through Sunday, 3:00 to 5:00, with $9 cocktails, a $5 Calidad lager, and $6 tacos including Okinawa sweet potato and beef barbacoa. A couple of reviewers have called it overpriced, and the portions are sharing-size, so come with a group and split everything; that’s how the menu is designed to be eaten, and it’s how the math works out best.</p>
+<h2>Why I Like It</h2>
+<p>I like that it feels like Costa Mesa growing up. Taco María left a hole in this city when it closed in 2023, and Maleza is the closest thing to picking up where it left off — same Santa Ana masa, same chef’s hands, but a bigger, warmer, louder room that’s built for a group night out instead of a hushed tasting menu. The yurt is gorgeous, the cocktails are serious, and the cornbread alone is worth the drive.</p>
+<h2>Best Time to Go</h2>
+<p>Happy hour on a Wednesday or Thursday, 3:00 to 5:00 — $9 cocktails, $6 tacos, and the room just warming up. For dinner, book ahead on OpenTable for Friday or Saturday; it’s the new hot table at The CAMP and it fills up. Lunch is the quiet move if you want the cornbread and the scallops without the wait.</p>
+<h2>Final Thoughts</h2>
+<p>Maleza is barely three months old and it already feels like it belongs — a Mexico City-inspired room with Orange County roots, run by a chef who helped earn this city a Michelin star and came back to cook here again. Order the scallops, order the cornbread, stay for the mezcal. This is the table I’d bring out-of-town friends to right now.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>

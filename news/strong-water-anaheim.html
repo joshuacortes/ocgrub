@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Strong Water Is Anaheim's Shipwreck Tiki Bar, and the Loco Moco Burger Is Worth the Voyage</title>
+    <meta name="description" content="Strong Water in Anaheim's Packing District is a candlelit shipwreck tiki bar where the Cannonball Tots, the Loco Moco Burger, and two hours of theater make it the most fun dinner in town — here's my visit.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+    
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+/* HERO */
+.ocg-hero {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.ocg-hero-bg {
+   position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 78%;
+  filter: blur(4px);
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.ocg-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 2;
+}
+
+.ocg-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.ocg-hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.ocg-hero p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+/* ARTICLE */
+.article-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article-wrap h2 {
+  margin-top: 24px;
+}
+
+</style>
+<!-- ADSENSE (KEEPED EXACT) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  <a href="/best-of/">Best Of Orange County</a>
+  
+  
+  <a href="/map/">Food Map</a>
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+  
+  <div style="height:80px;"></div>
+  
+  
+<!-- HERO -->
+<section class="ocg-hero">
+  <div class="ocg-hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/news-strong-water-anaheim-hires.jpg?raw=true');"></div>
+  <div class="ocg-hero-overlay"></div>
+  <div class="ocg-hero-content">
+    <h1>Strong Water Anaheim</h1>
+    <p>A candlelit shipwreck tiki bar in the Packing District — Cannonball Tots, a wagyu Loco Moco Burger, and cocktails with real theater.</p>
+  </div>
+</section>
+
+<!-- ARTICLE CONTENT -->
+<div class="article-wrap">
+
+<h2>Overview</h2>
+<p>The first thing you notice at <strong>Strong Water</strong> is the dark. Not dingy dark — shipwreck dark, candlelit and wood-paneled, the kind of dark that makes the whole room feel like a secret. It’s a tiki bar built like the hold of a sunken ship, and the moment the door closes behind you, Center Street Promenade disappears. I went in for one drink and stayed for dinner, which is exactly the trap this place sets: the cocktails are the headline, but the food is the reason you’ll come back.</p>
+<p>It opened in November 2019, the creation of husband-and-wife team Ying Chang and Robert Adamson — the same two behind the Blind Rabbit speakeasy just down the street — and it has since earned two James Beard nominations for its storytelling, its cocktails, and its hospitality. The whole place is built around the wreck of a fictional ship, the Clementine, with hidden rooms, a candlelit grotto, and a back bar called the Captain’s Quarters. Bring someone who likes a little theater with their dinner. Order the burger, order the tots, and let the bartender pick your second drink.</p>
+<h2>Where to Find It</h2>
+<p><strong>Strong Water Anaheim</strong><br>
+270 S Clementine St, Anaheim, CA 92805<br>
+Phone: (714) 844-2177<br>
+</p>
+<iframe src="https://www.google.com/maps?q=270%20S%20Clementine%20St%2C%20Anaheim%2C%20CA%2092805&output=embed" width="100%" height="300" style="border:0;" loading="lazy" title="Map — Strong Water Anaheim"></iframe>
+<p>It’s on Clementine Street in the Packing District, about a seven-minute walk from the Anaheim Packing House. Parking is the one thing to plan ahead for, and happily it’s a good plan: park in Car Park 4 at 295 W Center Street Promenade, on the corner of Clementine and Center Street, and Strong Water validates for two hours free — just bring your ticket inside. That validation is for Car Park 4 only, so don’t park in another structure expecting the same deal. There’s also metered street parking nearby, usually 90 minutes, but on a weekend night the Packing District gets busy and the garage is the easy call. I parked in Car Park 4, walked half a block, and never thought about the car again until the walk back.</p>
+<h2>Hours</h2>
+<ul><li>Monday - Wednesday: 5:00 PM - 11:00 PM</li><li>Thursday - Friday: 5:00 PM - 12:00 AM</li><li>Saturday: 12:00 PM - 12:00 AM</li><li>Sunday: 12:00 PM - 10:00 PM</li></ul>
+<p>It’s an evening place first — doors open at 5:00 on weeknights — but on weekends they open at noon, so a daytime visit is on the table too. Reservations are strongly recommended; it’s a small room, visits run about two hours, and weekend tables go fast.</p>
+<h2>What to Order</h2>
+<p>Start with the <strong>Cannonball Tots</strong> ($22) — a big plate of tater tots loaded with braised short rib, cheese fondue, lime crema, cherry tomatoes, and jalapeño. It’s the dish reviewers mention more than any other, and it eats like a meal on its own. Then get the <strong>Loco Moco Burger</strong> ($25), the house signature: an 8-ounce wagyu patty, Spam, a fried egg, a tempura-battered onion ring, bone marrow gravy, and Polynesian spread on a Hawaiian bun, with fries or mac salad. It’s huge — reviewers keep calling it a plate you can barely finish two-thirds of — and it’s the single most-ordered thing in the room for a reason.</p>
+<p>Beyond those two, the <strong>Miso Glazed Seabass</strong> ($36) and <strong>Hawaiian Garlic Shrimp</strong> are the lighter, brighter picks, the <strong>Crispy Lumpia</strong> ($15) is the easy shareable, and the <strong>Coconut Sambal Chicken</strong> ($25) is the sleeper entrée. Finish with the <strong>Banana Bread Cake</strong> — reviewers still think about it days later. On the drinks side, the <strong>Zombie King of Balacombé</strong> and <strong>Tales from the Black Lagoon</strong> are the signature serves, often arriving in collectible mugs with a little theater, and the <strong>Lapu Lapu</strong> comes with a flaming sugar cube on top.</p>
+<p>On pricing, be honest with yourself before you walk in: this is a $$ spot where the food is fairly priced and the drinks are the splurge. Small plates run $15 to $24, entrées $25 to $45, and most cocktails land around $16 to $19 — but a few of the big-format and rare-rum drinks climb to $40 and beyond, so check the menu before you order the 3 Dots &amp; a Dash. The two-hour visit, the validation, and the sheer amount of food on the table make it feel fair for a night out, but it’s a special-occasion kind of night, not a cheap Tuesday.</p>
+<h2>Why I Like It</h2>
+<p>I like that it commits completely to the bit. The shipwreck isn’t a theme pasted on the walls — it’s the whole room, the drinks, the food, the way the staff tells you the story of the Clementine like they believe it. And underneath the theater, the kitchen is serious: the tots, the burger, the seabass are all cooked like someone cares. It’s the rare Anaheim spot that feels like a destination instead of a stop on the way to somewhere else.</p>
+<h2>Best Time to Go</h2>
+<p>A weeknight is my pick — Tuesday or Wednesday, right at 5:00, when you can actually get a table without planning weeks ahead and the room is still settling in. Weekends are livelier and louder, and the Captain’s Quarters back bar is the move if you want something quieter. If you’re coming on a Friday or Saturday, book on OpenTable well ahead and aim for the earlier seating.</p>
+<h2>Final Thoughts</h2>
+<p>If you think Anaheim is all theme-park crowds and chain restaurants, Strong Water is the correction. Book a table, park in Car Park 4, bring your ticket in for validation, and order the Cannonball Tots and the Loco Moco Burger. It’s the most fun dinner in the Packing District — and the rare tiki bar where the food is just as memorable as the drinks.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+      
+      
+      
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</body>
+</html>
