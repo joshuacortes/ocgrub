@@ -26,56 +26,59 @@ body{
 }
 
 /* HEADER */
-.oc-header{
-  position:sticky;
-  top:0;
-  z-index:999;
-  background:#ffffff;
-  border-bottom:1px solid #e5e7eb;
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
 }
 
-.oc-header .container{
-  max-width:1200px;
-  margin:0 auto;
-  padding:10px 16px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
 }
 
-.oc-logo{
-  text-decoration:none;
-  color:#111827;
-  font-weight:700;
-  font-size:22px;
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
 }
 
-.oc-desktop-nav{
-  display:flex;
-  gap:20px;
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
 }
 
-.oc-desktop-nav a{
-  text-decoration:none;
-  color:#4b5563;
-  font-size:14px;
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
 }
 
-.oc-desktop-nav a:hover{
-  color:#111827;
+.oc-desktop-nav a:hover {
+  color: #1f2937;
 }
 
-.oc-cta{
-  display:flex;
-  gap:10px;
+.oc-cta {
+  display: flex;
+  gap: 10px;
 }
 
-.oc-cta a{
-  text-decoration:none;
-  padding:8px 14px;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:700;
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .btn-primary{
@@ -261,34 +264,164 @@ body{
     font-size:30px;
   }
 }
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
 </style>
 </head>
 
 <body>
 
 <header class="oc-header">
-<div class="container">
-<a href="/" class="oc-logo">OCGrub</a>
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
 
-<nav class="oc-desktop-nav">
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
 <a href="/groups">Group Picks</a>
 
 <a href="/date-and-everyday">Everyday Picks</a>
-<a href="/cities/">Cities</a>
+      <a href="/cities/">Cities</a>
 <a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+    </nav>
 
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
 
-
-
-</nav>
-
-<div class="oc-cta">
-<a href="/newsletter/" class="btn-outline">Newsletter</a>
-<a href="/get-featured/" class="btn-primary">Get Featured</a>
-</div>
-</div>
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
 </header>
 
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  
+  
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
 <div class="page-wrap">
 
 <section class="hero">

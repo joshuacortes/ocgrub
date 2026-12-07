@@ -28,56 +28,59 @@ body{
 }
 
 /* HEADER */
-.oc-header{
-  position:sticky;
-  top:0;
-  z-index:999;
-  background:#fff;
-  border-bottom:1px solid #e5e7eb;
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
 }
 
-.oc-header .container{
-  max-width:1200px;
-  margin:0 auto;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:10px 16px;
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
 }
 
-.oc-logo{
-  text-decoration:none;
-  color:#111827;
-  font-size:22px;
-  font-weight:700;
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
 }
 
-.oc-desktop-nav{
-  display:flex;
-  gap:20px;
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
 }
 
-.oc-desktop-nav a{
-  text-decoration:none;
-  color:#4b5563;
-  font-size:14px;
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
 }
 
-.oc-desktop-nav a:hover{
-  color:#111827;
+.oc-desktop-nav a:hover {
+  color: #1f2937;
 }
 
-.oc-cta{
-  display:flex;
-  gap:10px;
+.oc-cta {
+  display: flex;
+  gap: 10px;
 }
 
-.oc-cta a{
-  text-decoration:none;
-  padding:8px 14px;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:700;
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .btn-primary{
@@ -91,58 +94,66 @@ body{
 }
 
 /* MOBILE */
-.mobile-header-buttons{
-  display:none;
-  gap:8px;
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
 }
 
-.mobile-news-btn{
-  text-decoration:none;
-  background:#ff6b35;
-  color:#fff;
-  padding:8px 12px;
-  border-radius:8px;
-  font-size:14px;
-  font-weight:700;
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
 }
 
-.oc-menu-btn{
-  display:flex;
-  flex-direction:column;
-  gap:4px;
-  cursor:pointer;
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
 }
 
-.oc-menu-btn span{
-  width:22px;
-  height:2px;
-  background:#000;
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
 }
 
-#ocMobileMenu{
-  position:fixed;
-  top:0;
-  left:0;
-  width:250px;
-  height:100%;
-  background:#fff;
-  transform:translateX(-100%);
-  transition:.25s;
-  padding:60px 16px 16px;
-  z-index:998;
-  box-shadow:2px 0 12px rgba(0,0,0,.08);
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
 }
 
-#ocMobileMenu.active{
-  transform:translateX(0);
+#ocMobileMenu.active {
+  transform: translateX(0);
 }
 
-#ocMobileMenu a{
-  display:block;
-  text-decoration:none;
-  color:#111827;
-  padding:16px 0;
-  border-bottom:1px solid #eee;
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .mobile-btn-primary{
@@ -362,230 +373,100 @@ body{
     text-align:center;
   }
 }
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
 </style>
 </head>
 
 <body>
 
 <header class="oc-header">
-<div class="container">
-<a href="/" class="oc-logo">OCGrub</a>
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
 
-<nav class="oc-desktop-nav">
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
 <a href="/groups">Group Picks</a>
 
 <a href="/date-and-everyday">Everyday Picks</a>
-<a href="/cities/">Cities</a>
+      <a href="/cities/">Cities</a>
 <a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+    </nav>
 
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
 
-
-
-</nav>
-
-<div class="oc-cta">
-<a href="/newsletter/" class="btn-outline">Newsletter</a>
-<a href="/get-featured/" class="btn-primary">Get Featured</a>
-</div>
-
-<div class="mobile-header-buttons">
-<a href="/news/" class="mobile-news-btn">News</a>
-<div class="oc-menu-btn" id="mobileMenuBtn">
-<span></span><span></span><span></span>
-</div>
-</div>
-</div>
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
 </header>
 
+<!-- MOBILE MENU -->
 <div id="ocMobileMenu">
 <a href="/groups">Group Picks</a>
 
 <a href="/date-and-everyday">Everyday Picks</a>
-<a href="/cities/">Browse Cities</a>
+  <a href="/cities/">Browse Cities</a>
 <a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  
+  
 
-
-
-
-<a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
-<a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
 </div>
-
-<div class="oc-protein-list-container">
-<h1>Best Protein Restaurants in Orange County</h1>
-<p class="oc-protein-sub">Popular chain, public, and common high-protein restaurants across Orange County, CA.</p>
-
-<div class="oc-protein-categories">
-<button class="oc-protein-btn active" data-cat="all">All</button>
-<button class="oc-protein-btn" data-cat="chicken">Chicken</button>
-<button class="oc-protein-btn" data-cat="healthy">Healthy</button>
-<button class="oc-protein-btn" data-cat="steak">Steak</button>
-<button class="oc-protein-btn" data-cat="bowls">Bowls</button>
-</div>
-
-<input type="text" id="proteinSearch" class="oc-protein-search" placeholder="Search protein restaurants...">
-
-<div class="oc-protein-listings" id="proteinList"></div>
-</div>
-
-<div style="height:80px;"></div>
-
-<footer class="oc-footer">
-<div class="footer-container">
-
-<a href="/" class="footer-logo">OCGrub</a>
-
-<div class="footer-links">
-<a href="/groups">Group Picks</a>
-
-<a href="/date-and-everyday">Everyday Picks</a>
-<a href="/cities/">Cities</a>
-
-
-
-
-<a href="/about">About</a>
-<a href="/contact">Contact Us</a>
-<a href="/news/">News</a>
-<a href="/privacy/">Privacy</a>
-<a href="/terms/">Terms</a>
-</div>
-
-<div class="footer-cta">
-<a href="/newsletter/" class="btn-outline">Newsletter</a>
-<a href="/get-featured/" class="btn-primary">Get Featured</a>
-</div>
-
-<div class="footer-social">
-<a href="https://www.instagram.com/ocgrubnow">IG</a>
-<a href="https://x.com/ocgrub">X</a>
-</div>
-
-</div>
-
-<div class="footer-micro">&copy;2026 OCGrub. All rights reserved.</div>
-</footer>
 
 <script>
-const mobileMenu=document.getElementById('ocMobileMenu');
-document.getElementById('mobileMenuBtn').addEventListener('click',()=>{
-mobileMenu.classList.toggle('active');
-});
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
 
-const proteinData=[
-{
-name:"Chipotle Mexican Grill",
-slug:"chipotle-mexican-grill",
-category:"bowls",
-protein:"Chicken, Steak, Double Meat Bowls",
-city:"Orange County",
-img:"https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=600&q=80"
-},
-{
-name:"Chick-fil-A",
-slug:"chick-fil-a",
-category:"chicken",
-protein:"Grilled Nuggets, Chicken Sandwiches",
-city:"Orange County",
-img:"https://images.unsplash.com/photo-1562967916-eb82221dfb92?w=600&q=80"
-},
-{
-name:"The Habit Burger Grill",
-slug:"the-habit-burger-grill",
-category:"steak",
-protein:"Charburgers, Chicken, Steak",
-city:"Orange County",
-img:"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
-},
-{
-name:"Waba Grill",
-slug:"waba-grill",
-category:"healthy",
-protein:"Chicken Plates, Steak Bowls",
-city:"Orange County",
-img:""
-},
-{
-name:"Flame Broiler",
-slug:"flame-broiler",
-category:"healthy",
-protein:"Chicken Bowls, Beef Bowls",
-city:"Orange County",
-img:""
-},
-{
-name:"Panera Bread",
-slug:"panera-bread",
-category:"healthy",
-protein:"Chicken Salads, Turkey Sandwiches",
-city:"Orange County",
-img:""
-}
-];
-
-const list=document.getElementById('proteinList');
-const buttons=document.querySelectorAll('.oc-protein-btn');
-
-function render(items){
-list.innerHTML='';
-
-if(items.length===0){
-list.innerHTML='<p style="text-align:center;color:#6b7280;">No listings found.</p>';
-return;
-}
-
-items.forEach(item=>{
-const image=item.img
-? `<img src="${item.img}" class="oc-protein-img" alt="${item.name}">`
-: `<div class="oc-protein-img" style="background:#e5e7eb;"></div>`;
-
-list.innerHTML += `
-<div class="oc-protein-item">
-<div class="oc-protein-left">
-<a href="/protein/${item.slug}">${image}</a>
-
-<div class="oc-protein-info">
-<h2><a href="/protein/${item.slug}">${item.name}</a></h2>
-<p><strong>Protein Picks:</strong> ${item.protein}</p>
-<p><strong>Area:</strong> ${item.city}</p>
-<p><em>Category: ${item.category}</em></p>
-</div>
-</div>
-
-<a class="oc-protein-learn" href="/protein/${item.slug}">Learn More</a>
-</div>
-`;
-});
-}
-
-render(proteinData);
-
-buttons.forEach(btn=>{
-btn.addEventListener('click',function(){
-buttons.forEach(b=>b.classList.remove('active'));
-this.classList.add('active');
-
-const cat=this.dataset.cat;
-
-if(cat==="all"){
-render(proteinData);
-}else{
-render(proteinData.filter(x=>x.category===cat));
-}
-});
-});
-
-document.getElementById('proteinSearch').addEventListener('input',function(){
-const q=this.value.toLowerCase();
-const active=document.querySelector('.oc-protein-btn.active').dataset.cat;
-
-let filtered=proteinData.filter(x=>x.name.toLowerCase().includes(q));
-
-if(active!=="all"){
-filtered=filtered.filter(x=>x.category===active);
-}
-
-render(filtered);
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
 });
 </script>
 
