@@ -63,6 +63,8 @@ body {
   color: #4b5563;
   text-decoration: none;
   font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
 }
 
 /* CTA */
@@ -100,15 +102,18 @@ body {
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
-  color: #fff;
+  color: #ffffff;
   background: #ff6b35;
   padding: 8px 12px;
   border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
 }
 
 .oc-menu-btn {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 4px;
   cursor: pointer;
 }
@@ -116,7 +121,8 @@ body {
 .oc-menu-btn span {
   width: 22px;
   height: 2px;
-  background: #000;
+  background: #000000;
+  display: block;
 }
 
 /* MOBILE MENU */
@@ -126,21 +132,23 @@ body {
   left: 0;
   width: 250px;
   height: 100%;
-  background: #fff;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
   transform: translateX(-100%);
-  transition: 0.25s;
-  padding: 60px 16px;
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
   display: flex;
   flex-direction: column;
   z-index: 998;
 }
 
 #ocMobileMenu a {
-  padding: 16px 0;
-  border-bottom: 1px solid #e5e7eb;
-  text-decoration: none;
+  display: block;
   color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
   font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
 }
 
 #ocMobileMenu.active {
@@ -244,6 +252,36 @@ body {
   color: #9ca3af;
   margin-top: 20px;
 }
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
 </style>
 
 <!-- ADSENSE (KEEP THIS) -->
@@ -257,6 +295,7 @@ body {
   <div class="container">
     <a href="/" class="oc-logo">OCGrub</a>
 
+    <!-- DESKTOP NAV -->
     <nav class="oc-desktop-nav">
 <a href="/groups">Group Picks</a>
 
@@ -265,39 +304,46 @@ body {
 <a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
       
       
-      
-      
     </nav>
 
+    <!-- CTA BUTTONS -->
     <div class="oc-cta">
       <a href="/newsletter/" class="btn-outline">Newsletter</a>
       <a href="/get-featured/" class="btn-primary">Get Featured</a>
     </div>
 
+    <!-- MOBILE BUTTONS -->
     <div class="mobile-header-buttons">
       <a href="/news/" class="mobile-news-btn">News</a>
       <div class="oc-menu-btn" id="mobileMenuBtn">
-        <span></span><span></span><span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
     </div>
   </div>
 </header>
 
+<!-- MOBILE MENU -->
 <div id="ocMobileMenu">
 <a href="/groups">Group Picks</a>
 
 <a href="/date-and-everyday">Everyday Picks</a>
-  <a href="/cities/">Cities</a>
+  <a href="/cities/">Browse Cities</a>
 <a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
   
   
-  
-  
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
 </div>
 
 <script>
-document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-  document.getElementById('ocMobileMenu').classList.toggle('active');
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
 });
 </script>
 
