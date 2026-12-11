@@ -1508,6 +1508,16 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://ocgrub.com/cities/la-palma/jangmo-jip-la-palma</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/la-palma/maxwell-chicken-rice-la-palma</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://ocgrub.com/cities/los-alamitos/coconut-rabbit-los-alamitos</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
@@ -1515,6 +1525,16 @@
   <url>
        <loc>https://ocgrub.com/cities/los-alamitos/kampai-sushi-house-los-alamitos</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/los-alamitos/an-noodles-los-alamitos</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/los-alamitos/casitas-de-amigos-los-alamitos</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -1528,6 +1548,16 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://ocgrub.com/cities/laguna-beach/sapphire-laguna-beach</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/laguna-beach/selanne-steak-tavern-laguna-beach</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://ocgrub.com/cities/laguna-hills/tacos-de-birria-estilo-guadalajara-laguna-hills</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
@@ -1535,6 +1565,16 @@
   <url>
        <loc>https://ocgrub.com/cities/laguna-hills/kosher-bite-laguna-hills</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/laguna-hills/khao-hom-thai-bistro-laguna-hills</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/laguna-hills/kin-sushi-laguna-hills</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -1548,6 +1588,16 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://ocgrub.com/cities/laguna-niguel/el-cortez-mexican-bar-and-grill-laguna-niguel</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/laguna-niguel/spikes-fish-house-laguna-niguel</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://ocgrub.com/cities/orange/1886-brewing-co-orange</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
@@ -1555,6 +1605,16 @@
   <url>
        <loc>https://ocgrub.com/cities/orange/hanuman-thai-eatery-orange</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/orange/anepalco-orange</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/orange/provisions-market-orange</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -1568,6 +1628,16 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://ocgrub.com/cities/placentia/esthers-taco-house-placentia</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/placentia/jds-wingz-and-thingz-placentia</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://ocgrub.com/cities/santa-ana/all-african-cuisines-santa-ana</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
@@ -1575,6 +1645,16 @@
   <url>
        <loc>https://ocgrub.com/cities/santa-ana/lunch-bang-santa-ana</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/santa-ana/alta-baja-market-santa-ana</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/santa-ana/an-noodles-and-pho-santa-ana</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
@@ -1588,6 +1668,16 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://ocgrub.com/cities/seal-beach/bistro-st-germain-seal-beach</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/seal-beach/finbars-italian-kitchen-seal-beach</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://ocgrub.com/cities/tustin/seven-grams-tustin</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
@@ -1598,6 +1688,16 @@
        <priority>0.6400</priority>
   </url>
   <url>
+       <loc>https://ocgrub.com/cities/tustin/el-camino-cafe-tustin</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/tustin/storico-spaghetteria-tustin</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
        <loc>https://ocgrub.com/cities/westminster/mama-hieus-westminster</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
@@ -1605,6 +1705,16 @@
   <url>
        <loc>https://ocgrub.com/cities/westminster/quan-nhii-westminster</loc>
        <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/westminster/banh-mi-cho-cu-westminster</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://ocgrub.com/cities/westminster/bien-hen-westminster</loc>
+       <lastmod>2026-12-11T00:00:00+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
