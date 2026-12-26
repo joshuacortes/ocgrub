@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="./orange-county-grub.ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCGrub - Where to Book New Year's Eve Dinner in Orange County</title>
+    <meta name="description" content="Three independent OC restaurants actually running a set menu on New Year's Eve — prix fixe dinners in Anaheim and Newport Beach from $95 to $189 a person.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #ff6b35;
+  color: #fff;
+}
+
+.btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+}
+
+/* MOBILE */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* MENU */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+
+/* HERO — short banner, 4px blur, focused on the center of the image */
+.hero {
+  position: relative;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px);
+  transform: scale(1.05);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  margin: 0;
+}
+
+/* ARTICLE */
+.article {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #faf5ea;
+  padding: 24px;
+  border-radius: 12px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.article h2 {
+  margin-top: 28px;
+  margin-bottom: 6px;
+}
+
+.article h2:first-child {
+  margin-top: 0;
+}
+
+/* FOOTER */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+  padding: 8px 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+  padding: 10px 0;
+}
+
+.footer-micro {
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 20px;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+</style>
+
+<!-- ADSENSE (KEEP THIS) -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  
+  
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('https://github.com/joshuacortes/ocgrub/blob/main/photos/ranch-christmas-prime-rib-600px.jpg?raw=true')";"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Where to Book New Year's Eve Dinner in OC</h1>
+    <p>Three independent spots actually running a set menu on Dec 31 — from a $95 early seating to dinner plus dancing past midnight.</p>
+  </div>
+</section>
+
+<!-- ARTICLE -->
+<div class="article">
+
+<p>
+Still deciding on New Year's Eve? I pulled the OC spots actually running a set menu on Thursday, Dec 31 — not just open for regular service, but doing something for the night. Two are in Anaheim, and the third is in Newport Beach if you want dinner plus dancing. Prices run $95 to $189 a person depending on the seating, and the late seatings are the ones that go first. Everything below is from the restaurants' own listings as of late December — confirm before you book, because these menus are one night only and they sell out.
+</p>
+
+<h2>#1 <a href="https://ocgrub.com/news/the-ranch-restaurant-anaheim">THE RANCH Restaurant</a> (Anaheim)</h2>
+<p>The grown-up pick. THE RANCH is doing a four-course prix fixe on New Year's Eve at $175 per person (kids $45), with Wagyu filet or prime rib for the main and a glass of bubbles to close out the year. Business-professional attire, so this is the dress-up option on the list — the dining room earns it.</p>
+<img src="https://github.com/joshuacortes/ocgrub/blob/main/photos/ranch-dancing-christmas-600px.jpg?raw=true" alt="The dance floor at THE RANCH, packed for the holidays." style="width:100%;max-width:600px;height:auto;display:block;margin:18px 0 6px;border-radius:12px;">
+<p style="font-size:14px;color:#666;margin:0 0 18px;">The dance floor at THE RANCH, packed for the holidays.</p>
+<p>For a large party, call 714-817-4200 rather than trying to book it online. 1025 E Ball Rd, Anaheim.</p>
+
+<h2>#2 <a href="https://ocgrub.com/cities/anaheim/anaheim-white-house-anaheim">Anaheim White House</a> (Anaheim)</h2>
+<p>The most flexible option on the list, because you pick your night by seating. Early seatings at 4 to 4:30 p.m. run $105 per person, the 6 to 6:30 and 8 to 8:30 seatings are $120, and the midnight seating at 10 to 10:30 p.m. is $150 with a sparkling toast, party favors, and a DJ with dancing until 1:30 a.m. Prices are plus tax and gratuity.</p>
+<p>If you want to actually be there for the countdown without paying the top tier elsewhere, that midnight seating is the one to grab — and it's the first to go. Call 714-772-1381 to book.</p>
+
+<h2>#3 The Winery Restaurant (Newport Beach)</h2>
+<p>The dinner-plus-dancing pick, and note this is the Newport Beach location — not the Tustin one, which closed. Early birds get a three-course prix fixe from 4:30 to 6 p.m. at $95 per person, the lowest price on this list. The late seating, 8:30 to 9:30 p.m., is their "Boogie Wonderland" night: three courses plus a DJ, dancing, and a photo booth at $189 per person. Plus tax and gratuity either way.</p>
+<p>If your group wants a party after dinner instead of just a meal, this is the one. Call 949-999-6622 to book.</p>
+
+<h2>Final Thoughts</h2>
+<p>Book now — New Year's Eve is five days out and the late seatings sell first everywhere. If I had to pick: THE RANCH if you want the classic dressed-up dinner, Anaheim White House's midnight seating if you want the countdown at a fair price, and The Winery if the group wants to dance. All three are independent and local — that's the whole point of this site. Confirm your seating before you go, and if you ring in the new year at one of them, tell them OCGrub sent you.</p>
+
+</div>
+
+<footer class="oc-footer">
+  <div class="footer-container">
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+            <a href="/cities/">Cities</a>
+
+
+
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+    </div>
+  </div>
+
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
