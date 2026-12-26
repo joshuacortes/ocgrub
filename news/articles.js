@@ -5,7 +5,7 @@ const newsArticles = [
     slug: "new-years-eve-dinner-oc",
     img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/ranch-christmas-prime-rib-600px.jpg?raw=true",
     meta: "Orange County \u00b7 New Year's Eve",
-    excerpt: "Three independent OC spots running a set menu on Dec 31 \u2014 prix fixe dinners from $95 to $189 a person."
+    excerpt: "Seven independent OC spots running a set menu on Dec 31 \u2014 prix fixe dinners from $75 a person to a chef's tasting in Laguna."
   },
 
   {
