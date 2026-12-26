@@ -3,7 +3,7 @@ const newsArticles = [
   {
     title: "Where to Book New Year's Eve Dinner in Orange County",
     slug: "new-years-eve-dinner-oc",
-    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/ranch-christmas-prime-rib-600px.jpg?raw=true",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/nye-habana-candlelit-patio-1000px.jpg?raw=true",
     meta: "Orange County \u00b7 New Year's Eve",
     excerpt: "Seven independent OC spots running a set menu on Dec 31 \u2014 prix fixe dinners from $75 a person to a chef's tasting in Laguna."
   },
