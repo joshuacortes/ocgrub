@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="/orange-county-grub.ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where Should We Eat in Orange County? The OCGrub Picker Decides</title>
+<meta name="description" content="Can't decide where to eat in Orange County? Answer four quick questions and OCGrub picks one independent local restaurant for you, plus a backup.">
+<link rel="canonical" href="https://ocgrub.com/picker">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OCGrub">
+<meta property="og:title" content="Where Should We Eat in Orange County? The OCGrub Picker Decides">
+<meta property="og:description" content="Can't decide where to eat in Orange County? Answer four quick questions and OCGrub picks one independent local restaurant for you, plus a backup.">
+<meta property="og:url" content="https://ocgrub.com/picker">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Where Should We Eat in Orange County? The OCGrub Picker Decides">
+<meta name="twitter:description" content="Can't decide where to eat in Orange County? Answer four quick questions and OCGrub picks one independent local restaurant for you, plus a backup.">
+<link rel="alternate" type="application/rss+xml" title="OCGrub News" href="https://ocgrub.com/feed.xml">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-378RHVD2SY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-378RHVD2SY');
+</script>
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf5ea;
+}
+
+/* HEADER */
+.oc-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  width: 100%;
+}
+
+.oc-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+}
+
+/* LOGO */
+.oc-logo {
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* DESKTOP NAV */
+.oc-desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.oc-desktop-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.oc-desktop-nav a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.oc-cta {
+  display: flex;
+  gap: 10px;
+}
+
+.oc-cta a {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.oc-cta .btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.oc-cta .btn-outline {
+  border: 1px solid #d1d5db;
+  color: #1f2937;
+  background: transparent;
+}
+
+/* MOBILE HEADER BUTTONS */
+.mobile-header-buttons {
+  display: none;
+  gap: 8px;
+  align-items: center;
+}
+
+/* MOBILE NEWS BUTTON */
+.mobile-news-btn {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  background: #ff6b35;
+  padding: 8px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  margin-right:10px;
+}
+
+/* HAMBURGER BUTTON */
+.oc-menu-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.oc-menu-btn span {
+  width: 22px;
+  height: 2px;
+  background: #000000;
+  display: block;
+}
+
+/* MOBILE MENU */
+#ocMobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.25s ease;
+  padding: 60px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  z-index: 998;
+}
+
+#ocMobileMenu a {
+  display: block;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#ocMobileMenu a.mobile-btn-primary {
+  background: #ff6b35;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#ocMobileMenu a.mobile-btn-outline {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ACTIVE CLASS FOR MOBILE MENU */
+#ocMobileMenu.active {
+  transform: translateX(0);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .oc-desktop-nav,
+  .oc-cta {
+    display: none;
+  }
+  .mobile-header-buttons {
+    display: flex;
+  }
+}
+</style>
+<style>
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#faf5ea;color:#1f2937}
+  main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+  h1{font-size:34px;line-height:1.15;margin:8px 0 10px}
+  .sub{color:#4b5563;font-size:17px;line-height:1.5;margin:0 0 28px}
+  .step{background:#fff;border:1px solid #e7ddc8;border-radius:14px;padding:20px;margin-bottom:16px}
+  .step h2{font-size:17px;margin:0 0 14px}
+  .step h2 span{color:#ff6b35}
+  .opts{display:flex;flex-wrap:wrap;gap:10px}
+  .opt{border:1.5px solid #d8cdb4;background:#fffdf7;border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ff6b35}
+  .opt.sel{background:#ff6b35;border-color:#ff6b35;color:#fff;font-weight:700}
+  #decide{display:block;width:100%;background:#ff6b35;color:#fff;border:0;border-radius:12px;padding:16px;font-size:18px;font-weight:700;cursor:pointer;margin-top:8px}
+  #decide:disabled{background:#d8cdb4;cursor:not-allowed}
+  #result{display:none;margin-top:28px}
+  .pick{background:#fff;border:2px solid #ff6b35;border-radius:16px;padding:26px}
+  .pick .kicker{color:#ff6b35;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+  .pick h2{font-size:30px;margin:6px 0 4px}
+  .pick .meta{color:#4b5563;margin-bottom:12px}
+  .pick p{line-height:1.55}
+  .pick a.cta{display:inline-block;background:#1f2937;color:#fff;text-decoration:none;border-radius:8px;padding:11px 18px;font-weight:600;margin-top:8px}
+  .backup{background:#fff;border:1px solid #e7ddc8;border-radius:14px;padding:18px 22px;margin-top:14px}
+  .backup h3{margin:0 0 4px;font-size:19px}
+  .backup a{color:#ff6b35;font-weight:600;text-decoration:none}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .actions button{border:1.5px solid #1f2937;background:transparent;border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer;font-family:inherit;font-weight:600}
+  .note{color:#6b7280;font-size:13px;line-height:1.5;margin-top:22px}
+  footer a{color:#4b5563}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1189512042031215"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="oc-header">
+  <div class="container">
+    <a href="/" class="oc-logo">OCGrub</a>
+
+    <!-- DESKTOP NAV -->
+    <nav class="oc-desktop-nav">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      
+      
+    </nav>
+
+    <!-- CTA BUTTONS -->
+    <div class="oc-cta">
+      <a href="/newsletter/" class="btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="btn-primary">Get Featured</a>
+    </div>
+
+    <!-- MOBILE BUTTONS -->
+    <div class="mobile-header-buttons">
+      <a href="/news/" class="mobile-news-btn">News</a>
+      <div class="oc-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="ocMobileMenu">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+  <a href="/cities/">Browse Cities</a>
+<a href="https://www.instagram.com/ocgrubnow/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+  
+  
+
+  <a href="/newsletter/" class="mobile-btn-outline">Join Newsletter</a>
+  <a href="/get-featured/" class="mobile-btn-primary">Get Featured</a>
+</div>
+
+<script>
+const mobileMenu = document.getElementById('ocMobileMenu');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+mobileBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('active');
+});
+</script>
+
+  
+  
+  
+  
+  
+
+<main>
+  <h1>Where should we eat in Orange County?</h1>
+  <p class="sub">Stop scrolling. Answer four questions and I'll decide for you — one independent local spot, plus a backup if the group chat vetoes it. Every pick is a real place already on OCGrub. No chains, ever.</p>
+
+  <section class="step"><h2><span>1.</span> Which city?</h2><div class="opts" id="city"></div></section>
+  <section class="step"><h2><span>2.</span> What's the occasion?</h2><div class="opts" id="occasion"></div></section>
+  <section class="step"><h2><span>3.</span> Budget per person?</h2><div class="opts" id="budget"></div></section>
+  <section class="step"><h2><span>4.</span> What vibe?</h2><div class="opts" id="vibe"></div></section>
+
+  <button id="decide" disabled>Decide for us</button>
+
+  <div id="result" aria-live="polite"></div>
+
+  <p class="note">Picks come from restaurants already featured on OCGrub. Budget is a rough guide based on menu prices on each restaurant's OCGrub page — check the full page for current menu, hours, and parking before you go.</p>
+</main>
+
+<script>
+/* Picker data — real restaurants already on ocgrub.com.
+   budget: 1 = mostly under ~$18, 2 = ~$18–35, 3 = splurge. null = not tagged
+   (no reliable prices on the OCGrub page yet); untagged spots are never
+   penalized on budget. See picker-README.md before editing. */
+const PICKS = [
+ // Anaheim
+ {name:"THE RANCH",city:"Anaheim",cuisine:"Steakhouse",url:"https://ocgrub.com/news/the-ranch-restaurant-anaheim",occ:["groups","birthday","date"],budget:null,vibe:["fancy"],blurb:"Anaheim's marquee steakhouse — dry-aged Delmonico and a 58-ounce Cowboy ribeye from its own farm. This is the big-night-out answer."},
+ {name:"Anaheim White House",city:"Anaheim",cuisine:"Italian steakhouse",url:"https://ocgrub.com/cities/anaheim/anaheim-white-house-anaheim",occ:["date","birthday","groups"],budget:[3],vibe:["fancy","cozy"],blurb:"Family-run Italian steakhouse in a restored 1909 mansion on Anaheim Boulevard. Salmon Chocolat, filet mignon, pappardelle Bolognese."},
+ {name:"Mama Cozza's Italian Restaurant",city:"Anaheim",cuisine:"Italian",url:"https://ocgrub.com/cities/anaheim/mama-cozzas-italian-restaurant",occ:["family","date","groups"],budget:[1,2],vibe:["cozy"],blurb:"Comforting Italian favorites the way Anaheim families have done it for years."},
+ {name:"Cortina's Italian Market & Pizzeria",city:"Anaheim",cuisine:"Pizza & Italian market",url:"https://ocgrub.com/cities/anaheim/cortinas-italian-market-pizzeria",occ:["family","groups"],budget:[1],vibe:["laid-back"],blurb:"Pizza plus an Italian market to wander — easy win with kids or a hungry crew."},
+ {name:"Rosine's Mediterranean Grill",city:"Anaheim",cuisine:"Lebanese & Armenian",url:"https://ocgrub.com/cities/anaheim/rosines-mediterranean-grill-anaheim",occ:["family","groups","date"],budget:[1],vibe:["cozy"],blurb:"Family-run spot in Anaheim Hills: rotisserie chicken, chilled mezzeh, kebabs. Generous plates, gentle prices."},
+ {name:"Sweetheart's Dessert Lounge",city:"Anaheim",cuisine:"Dessert lounge",url:"https://ocgrub.com/cities/anaheim/sweethearts-dessert-lounge",occ:["date","family"],budget:[1],vibe:["cozy"],blurb:"Female-owned halal dessert lounge — Dubai chocolate, scoopable cookie dough, tiramisu. The after-dinner move."},
+ {name:"Taco Spot",city:"Anaheim",cuisine:"Tacos",url:"https://ocgrub.com/news/taco-spot-anaheim",occ:["family","groups"],budget:null,vibe:["lively","laid-back"],blurb:"A late-night taco favorite. When the group can't agree on anything else, tacos end the debate."},
+ // Costa Mesa
+ {name:"Tres Muchachos Wine Bar & Kitchen",city:"Costa Mesa",cuisine:"Wine bar & kitchen",url:"https://ocgrub.com/cities/costa-mesa/tres-muchachos-wine-bar-and-kitchen",occ:["date","groups"],budget:[2],vibe:["cozy"],blurb:"A relaxed glass of wine with a kitchen-driven menu. Date night without the stiffness."},
+ {name:"Habana",city:"Costa Mesa",cuisine:"Cuban",url:"https://ocgrub.com/news/habana-costa-mesa",occ:["date","birthday","groups"],budget:null,vibe:["cozy","lively"],blurb:"Ropa vieja, lechón asado, and paella on a candlelit patio at The LAB since 1995."},
+ {name:"VACA",city:"Costa Mesa",cuisine:"Spanish tapas & steakhouse",url:"https://ocgrub.com/cities/costa-mesa/vaca-costa-mesa",occ:["date","birthday"],budget:[3],vibe:["fancy"],blurb:"Chef Amar Santana's Spanish tapas and steakhouse — seafood paella, warm octopus, dry-aged ribeye."},
+ {name:"Avila's El Ranchito",city:"Costa Mesa",cuisine:"Mexican",url:"https://ocgrub.com/cities/costa-mesa/avilas-el-ranchito",occ:["family","groups"],budget:[2],vibe:["lively","laid-back"],blurb:"Classic, generous Mexican plates. Nobody leaves hungry, nobody argues with the choice."},
+ {name:"Seabirds Kitchen",city:"Costa Mesa",cuisine:"Vegan",url:"https://ocgrub.com/cities/costa-mesa/seabirds-kitchen-costa-mesa",occ:["date","family"],budget:[1],vibe:["laid-back","adventurous"],blurb:"Fully vegan comfort food at The LAB — beer-battered avocado tacos and jackfruit nachos that convert skeptics."},
+ {name:"Plums Cafe",city:"Costa Mesa",cuisine:"Breakfast & brunch",url:"https://ocgrub.com/cities/costa-mesa/plums-cafe-costa-mesa",occ:["family","date"],budget:[1,2],vibe:["cozy","laid-back"],blurb:"Family-owned brunch cafe with a famous Dutch baby and a 2-lb cinnamon roll. Morning decision: made."},
+ {name:"Outpost Kitchen",city:"Costa Mesa",cuisine:"Aussie-inspired brunch",url:"https://ocgrub.com/cities/costa-mesa/outpost-kitchen-costa-mesa",occ:["family","date"],budget:[2],vibe:["laid-back"],blurb:"Aussie-inspired brunch across from South Coast Plaza — gluten-free blueberry pancakes, steak skillet."},
+ // Santa Ana
+ {name:"Lola Gaspar",city:"Santa Ana",cuisine:"Mexican-inspired small plates",url:"https://ocgrub.com/news/lola-gaspar-santa-ana",occ:["date","groups","birthday"],budget:null,vibe:["lively","cozy"],blurb:"Bluefin tuna tostadas and cocktails in a historic Artists' Village building — a Michelin Bib Gourmand since 2008."},
+ {name:"Benchmark",city:"Santa Ana",cuisine:"Contemporary American",url:"https://ocgrub.com/cities/santa-ana/benchmark-santa-ana",occ:["date","groups"],budget:[2],vibe:["cozy"],blurb:"Polished, contemporary room downtown — built for a meal out or a get-together."},
+ {name:"Chapter One",city:"Santa Ana",cuisine:"American & cocktails",url:"https://ocgrub.com/cities/santa-ana/chapter-one-santa-ana",occ:["groups","date"],budget:[2],vibe:["lively"],blurb:"Downtown gathering spot for dinner and drinks before a lively night out."},
+ {name:"La Super Birria",city:"Santa Ana",cuisine:"Birria",url:"https://ocgrub.com/cities/santa-ana/la-super-birria-santa-ana",occ:["family","groups"],budget:[1],vibe:["laid-back","adventurous"],blurb:"Michoacán-style beef birria, quesabirria, handmade tortillas and consommé. Bring napkins."},
+ {name:"Taqueria Zamora",city:"Santa Ana",cuisine:"Mexican",url:"https://ocgrub.com/cities/santa-ana/taqueria-zamora",occ:["family","groups"],budget:[1],vibe:["laid-back"],blurb:"Handmade corn tortillas and Mexican favorites — casual and flavor-first."},
+ // Fullerton
+ {name:"The Cellar",city:"Fullerton",cuisine:"French",url:"https://ocgrub.com/news/the-cellar-fullerton",occ:["date","birthday"],budget:null,vibe:["fancy","cozy"],blurb:"Fullerton's special-occasion French dining room since 1969 — lobster bisque and Chateaubriand for two."},
+ {name:"Stubrik's Steakhouse & Bar",city:"Fullerton",cuisine:"Steakhouse",url:"https://ocgrub.com/cities/fullerton/stubriks-steakhouse-bar",occ:["groups","birthday","date"],budget:[2,3],vibe:["lively"],blurb:"Steaks, sides, and a full bar — the team-dinner and birthday-table answer in Fullerton."},
+ {name:"Roman Cucina",city:"Fullerton",cuisine:"Italian",url:"https://ocgrub.com/cities/fullerton/roman-cucina-fullerton",occ:["family","date","groups"],budget:[2],vibe:["cozy"],blurb:"Family-run Italian on Harbor Boulevard: Pasta Tombrello, chicken parmigiana, cannoli."},
+ {name:"Fuoco Pizzeria Napoletana",city:"Fullerton",cuisine:"Neapolitan pizza",url:"https://ocgrub.com/cities/fullerton/fuoco-pizzeria-fullerton",occ:["date","family"],budget:[2],vibe:["cozy","laid-back"],blurb:"Proper Neapolitan pies for a classic pizza night that still feels like going out."},
+ {name:"Haruka Sake and Sushi",city:"Fullerton",cuisine:"Sushi & omakase",url:"https://ocgrub.com/cities/fullerton/haruka-sake-and-sushi-fullerton",occ:["date","birthday"],budget:[2,3],vibe:["adventurous","cozy"],blurb:"Chef's-choice omakase, salmon carpaccio, and specialty rolls on Malvern Ave."},
+ // Garden Grove
+ {name:"Smoke Queen Barbecue",city:"Garden Grove",cuisine:"Barbecue",url:"https://ocgrub.com/news/smoke-queen-barbecue-garden-grove",occ:["groups","family"],budget:[2],vibe:["lively","adventurous"],blurb:"USDA prime brisket slow-smoked over white oak, char siu pork belly, dirty rice. Worth planning around."},
+ {name:"Aunt Yese's Home Cooking",city:"Garden Grove",cuisine:"Home cooking",url:"https://ocgrub.com/cities/garden-grove/aunt-yeses",occ:["family","groups"],budget:null,vibe:["cozy","laid-back"],blurb:"Hearty, comforting home-style meals. Like eating at the auntie's house everyone wishes they had."},
+ {name:"Phở 45",city:"Garden Grove",cuisine:"Vietnamese pho",url:"https://ocgrub.com/cities/garden-grove/pho-45",occ:["family","date"],budget:[1],vibe:["cozy","laid-back"],blurb:"Warming, comforting bowls of pho — the cold-night, no-debate answer."},
+ {name:"Sababa Falafel Shop",city:"Garden Grove",cuisine:"Falafel & Middle Eastern",url:"https://ocgrub.com/news/sababa-falafel-shop-garden-grove",occ:["family","groups"],budget:null,vibe:["laid-back"],blurb:"Falafel fried to order, pitas stuffed with ribeye hummus. Small shop, big following."},
+ {name:"Mo Ran Gak",city:"Garden Grove",cuisine:"Korean barbecue",url:"https://ocgrub.com/cities/garden-grove/mo-ran-gak-garden-grove",occ:["groups","family","birthday"],budget:[2,3],vibe:["lively","adventurous"],blurb:"Table-grilled galbi, banchan, seafood, and house-made cold buckwheat noodles since 2000. Groups thrive here."},
+ // Orange
+ {name:"Gabbi's Mexican Kitchen",city:"Orange",cuisine:"Mexican",url:"https://ocgrub.com/cities/orange/gabbis-mexican-kitchen-orange",occ:["date","birthday","groups"],budget:[2],vibe:["cozy"],blurb:"Heritage recipes with modern elegance in the heart of the Plaza."},
+ {name:"Haven Craft Kitchen + Bar",city:"Orange",cuisine:"Craft kitchen & bar",url:"https://ocgrub.com/cities/orange/haven-craft-kitchen-orange",occ:["groups","date"],budget:[2],vibe:["lively"],blurb:"Scratch-made comfort food, rare craft beers, and creative cocktails in Old Towne."},
+ {name:"Hobbit Restaurant",city:"Orange",cuisine:"Prix fixe",url:"https://ocgrub.com/cities/orange/hobbit-restaurant-orange",occ:["birthday","date"],budget:[3],vibe:["fancy","adventurous"],blurb:"A multi-course prix fixe experience with wine-cellar champagne breaks. The milestone-birthday pick."},
+ {name:"Orange Hill Restaurant",city:"Orange",cuisine:"Steaks & seafood, views",url:"https://ocgrub.com/cities/orange/orange-hill-restaurant-orange",occ:["birthday","date","groups"],budget:[3],vibe:["fancy"],blurb:"Panoramic Orange County views with prime steaks and fresh seafood. Sunset does half the work."},
+ {name:"Hollingshead's Delicatessen",city:"Orange",cuisine:"Deli",url:"https://ocgrub.com/cities/orange/hollingsheads-delicatessen-orange",occ:["family","groups"],budget:[1],vibe:["laid-back"],blurb:"Family-owned deli — Great Scott, Little Italy, and pastrami sandwiches beside rotating taps."},
+ // Tustin
+ {name:"CHAAK Kitchen",city:"Tustin",cuisine:"Yucatán-inspired",url:"https://ocgrub.com/cities/tustin/chaak-kitchen",occ:["date","groups","birthday"],budget:null,vibe:["adventurous","lively"],blurb:"Yucatán-inspired cooking and bold flavors in Old Town Tustin. The pick that makes you look like you know things."},
+ {name:"Habuya Okinawan Dining",city:"Tustin",cuisine:"Okinawan & Japanese",url:"https://ocgrub.com/cities/tustin/habuya-okinawan-dining",occ:["date","family"],budget:[1],vibe:["cozy","adventurous"],blurb:"Traditional Okinawan dishes and Japanese comfort food in a cozy izakaya room."},
+ {name:"Honda-Ya",city:"Tustin",cuisine:"Izakaya",url:"https://ocgrub.com/cities/tustin/honda-ya-tustin",occ:["groups","date"],budget:[1,2],vibe:["lively","adventurous"],blurb:"OC's oldest izakaya since 1993 — yakitori skewers, ramen, tatami rooms, a 300-plus dish menu."},
+ {name:"Tanakaya",city:"Tustin",cuisine:"Handmade soba",url:"https://ocgrub.com/cities/tustin/tanakaya-tustin",occ:["date","family"],budget:[2],vibe:["cozy","adventurous"],blurb:"Handmade Japanese soba specialist from Takasaki — try the six-bundle cold soba sampler."},
+ {name:"Cream Pan",city:"Tustin",cuisine:"Japanese-French bakery",url:"https://ocgrub.com/cities/tustin/cream-pan-tustin",occ:["family","date"],budget:[1],vibe:["laid-back","cozy"],blurb:"Strawberry croissants, custard cream buns, azuki cream — Old Town Tustin's beloved bakery."},
+ {name:"Peter's Gourmade Burgers",city:"Tustin",cuisine:"Burgers",url:"https://ocgrub.com/cities/tustin/peters-gourmade-burgers",occ:["family","groups"],budget:[1],vibe:["laid-back"],blurb:"Satisfying patties, fresh toppings, zero fuss. Burger night, decided."},
+ // Huntington Beach
+ {name:"Sugar Shack Cafe",city:"Huntington Beach",cuisine:"Breakfast cafe",url:"https://ocgrub.com/cities/huntington-beach/sugar-shack-cafe-huntington-beach",occ:["family","date"],budget:null,vibe:["laid-back"],blurb:"Pancakes and a breakfast burrito on Main Street with a front-row seat to Surf City waking up."},
+ {name:"Black Trumpet Bistro",city:"Huntington Beach",cuisine:"Bistro",url:"https://ocgrub.com/cities/huntington-beach/black-trumpet-bistro-huntington-beach",occ:["date","birthday"],budget:null,vibe:["cozy"],blurb:"Saffron seafood paella and filet mignon kebobs on Yorktown Avenue — a quiet local favorite."},
+ {name:"Capone's Italian Cucina",city:"Huntington Beach",cuisine:"Italian",url:"https://ocgrub.com/cities/huntington-beach/capones-italian-cucina-huntington-beach",occ:["family","date","groups"],budget:[2],vibe:["cozy"],blurb:"Family-run Italian: house-made gnocchi, lasagna, pollo Marsala, tiramisu."},
+ {name:"Matsu",city:"Huntington Beach",cuisine:"Japanese & teppanyaki",url:"https://ocgrub.com/cities/huntington-beach/matsu-huntington-beach",occ:["family","groups","birthday"],budget:[2],vibe:["lively"],blurb:"Family-owned since 1978 — sushi bar, teppanyaki room, and a dining room that handles a crowd."},
+ {name:"Riip Beer & Pizza",city:"Huntington Beach",cuisine:"Pizza & beer",url:"https://ocgrub.com/cities/huntington-beach/riip-beer-pizza-huntington-beach",occ:["groups","family"],budget:[1],vibe:["lively","laid-back"],blurb:"Detroit squares and thin sourdough pies with award-winning beer. Group chat approved."},
+ {name:"Mama's Comfort Food & Cocktails",city:"Huntington Beach",cuisine:"Comfort food & brunch",url:"https://ocgrub.com/news/mamas-on-39-huntington-beach",occ:["family","groups"],budget:[2],vibe:["lively","laid-back"],blurb:"Chicken and waffles, steak benedict, bottomless mimosas, dog-friendly patio energy."}
+];
+
+const CITIES=[...new Set(PICKS.map(p=>p.city))];
+const OCCASIONS=[["groups","Group dinner"],["date","Date night"],["birthday","Birthday"],["family","Family meal"]];
+const BUDGETS=[[1,"$ · keep it casual"],[2,"$$ · mid-range"],[3,"$$$ · splurge"]];
+const VIBES=[["cozy","Cozy"],["lively","Lively"],["fancy","Fancy"],["laid-back","Laid-back"],["adventurous","Try something new"]];
+const sel={city:null,occasion:null,budget:null,vibe:null};
+let lastTop=[];
+
+function renderOpts(id,items,key){
+  const box=document.getElementById(id);
+  items.forEach(([val,label])=>{
+    const b=document.createElement('button');
+    b.className='opt';b.textContent=label;b.dataset.val=val;
+    b.onclick=()=>{sel[key]=(key==='budget'?Number(val):val);
+      [...box.children].forEach(c=>c.classList.toggle('sel',c===b));refresh();};
+    box.appendChild(b);
+  });
+}
+renderOpts('city',CITIES.map(c=>[c,c]),'city');
+renderOpts('occasion',OCCASIONS,'occasion');
+renderOpts('budget',BUDGETS,'budget');
+renderOpts('vibe',VIBES,'vibe');
+
+function refresh(){
+  document.getElementById('decide').disabled=!(sel.city&&sel.occasion&&sel.budget&&sel.vibe);
+}
+function score(p){
+  let s=0;
+  if(p.city===sel.city)s+=50; else return -1;
+  if(p.occ.includes(sel.occasion))s+=30;
+  if(p.vibe.includes(sel.vibe))s+=20;
+  if(p.budget===null)s+=6;                       /* untagged: neutral, never punished */
+  else if(p.budget.includes(sel.budget))s+=15;
+  else if(p.budget.some(b=>Math.abs(b-sel.budget)===1))s+=4;
+  return s;
+}
+function decide(exclude){
+  const ranked=PICKS.map(p=>({p,s:score(p)})).filter(x=>x.s>=0)
+    .sort((a,b)=>b.s-a.s);
+  const pool=ranked.filter(x=>x.s>=ranked[0].s-10 && x.p.name!==exclude);
+  const top=pool[Math.floor(Math.random()*Math.min(pool.length,3))]||ranked[0];
+  const backup=ranked.find(x=>x.p.name!==top.p.name);
+  lastTop=[top.p,backup?backup.p:null];
+  show(top.p,backup?backup.p:null);
+}
+function show(p,backup){
+  const occ=OCCASIONS.find(o=>o[0]===sel.occasion)[1].toLowerCase();
+  const shareText=`OCGrub decided for us: ${p.name} in ${p.city} for ${occ}. Full pick: ${p.url}`;
+  const params=new URLSearchParams({city:sel.city,occasion:sel.occasion,budget:sel.budget,vibe:sel.vibe,pick:p.name});
+  history.replaceState(null,'','?'+params.toString());
+  document.getElementById('result').style.display='block';
+  document.getElementById('result').innerHTML=`
+    <div class="pick">
+      <div class="kicker">OCGrub decided</div>
+      <h2>${p.name}</h2>
+      <div class="meta">${p.cuisine} · ${p.city}</div>
+      <p>${p.blurb}</p>
+      <a class="cta" href="${p.url}">See the full OCGrub pick →</a>
+    </div>
+    ${backup?`<div class="backup"><div class="kicker" style="color:#ff6b35;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:12px">Backup if the group vetoes</div>
+      <h3>${backup.name}</h3><div class="meta" style="color:#4b5563">${backup.cuisine} · ${backup.city}</div>
+      <p style="line-height:1.5">${backup.blurb}</p>
+      <a href="${backup.url}">See the backup pick →</a></div>`:''}
+    <div class="actions">
+      <button id="shareBtn">Share with the group chat</button>
+      <button id="copyBtn">Copy result link</button>
+      <button id="againBtn">Decide again</button>
+    </div>`;
+  document.getElementById('shareBtn').onclick=async()=>{
+    if(navigator.share){try{await navigator.share({title:'OCGrub decided for us',text:shareText,url:location.href});}catch(e){}}
+    else{await navigator.clipboard.writeText(shareText+' '+location.href);alert('Copied — paste it in the group chat.');}
+  };
+  document.getElementById('copyBtn').onclick=async()=>{
+    await navigator.clipboard.writeText(location.href);alert('Result link copied.');
+  };
+  document.getElementById('againBtn').onclick=()=>decide(p.name);
+  document.getElementById('result').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('decide').onclick=()=>decide(null);
+
+/* Restore a shared result link */
+(function(){
+  const q=new URLSearchParams(location.search);
+  if(q.get('pick')){
+    sel.city=q.get('city');sel.occasion=q.get('occasion');
+    sel.budget=Number(q.get('budget'));sel.vibe=q.get('vibe');
+    const p=PICKS.find(x=>x.name===q.get('pick'));
+    if(p&&sel.city&&sel.occasion&&sel.budget&&sel.vibe){
+      const backup=PICKS.map(x=>({p:x,s:score(x)})).filter(x=>x.s>=0&&x.p.name!==p.name)
+        .sort((a,b)=>b.s-a.s)[0];
+      show(p,backup?backup.p:null);
+    }
+  }
+})();
+</script>
+</body>
+
+<div style="height:80px;"></div>
+  
+  <footer class="oc-footer">
+  <div class="footer-container">
+    <!-- LOGO -->
+    <a href="/" class="footer-logo">OCGrub</a>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+<a href="/groups">Group Picks</a>
+
+<a href="/date-and-everyday">Everyday Picks</a>
+      <a href="/cities/">Cities</a>
+      
+      <a href="/about">About</a>
+<a href="/contact">Contact Us</a>
+<a href="/news/">News</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+
+    <!-- CTA BUTTONS -->
+    <div class="footer-cta">
+      <a href="/newsletter/" class="footer-btn-outline">Newsletter</a>
+      <a href="/get-featured/" class="footer-btn-primary">Get Featured</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="footer-social">
+      <a href="https://www.instagram.com/ocgrubnow" title="Instagram">IG</a>
+      <a href="https://x.com/ocgrub" title="X.com">X</a>
+    </div>
+  </div>
+
+  <!-- MICRO COPYRIGHT -->
+  <div class="footer-micro">
+    &copy;2026 OCGrub. All rights reserved.
+  </div>
+</footer>
+
+<style>
+/* FOOTER STYLES */
+.oc-footer {
+  background: #f9fafb;
+  border-top: 1px solid #e2e8f0;
+  padding: 40px 16px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LOGO */
+.footer-logo {
+  font-weight: 700;
+  font-size: 20px;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+/* QUICK LINKS */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #1f2937;
+}
+
+/* CTA BUTTONS */
+.footer-cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-btn-primary,
+.footer-btn-outline {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.footer-btn-primary {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+.footer-btn-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #1f2937;
+}
+
+/* SOCIAL ICONS */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  color: #1f2937;
+  font-weight: bold;
+  text-align: center;
+  line-height: 32px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.footer-social a:hover {
+  background: #ff6b35;
+  color: #ffffff;
+}
+
+/* MICRO COPYRIGHT */
+.footer-micro {
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  font-size: 12px;
+  color: #9ca3af; /* light gray */
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-links {
+    gap: 12px;
+  }
+  .footer-cta {
+    gap: 10px;
+  }
+  .footer-social {
+    gap: 10px;
+  }
+}
+</style>
+  
+  
+</html>
