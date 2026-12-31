@@ -1,0 +1,62 @@
+# OCGrub
+
+> OCGrub is a curated guide to independent, locally owned restaurants in Orange County, California, picked by Joshua Cortes, who was born and raised in Fullerton. No chains. Listings are organized by city and by occasion (groups, date night, birthdays, family dinners) to answer one question: where should we eat in Orange County? Featured placements are labeled; rankings are not for sale.
+
+## Key pages
+
+- [Homepage](https://ocgrub.com/): Orange County's best independent restaurants for groups, dates and deals
+- [Group Picks](https://ocgrub.com/groups): restaurants that work for larger parties and team outings
+- [Date Night & Everyday Picks](https://ocgrub.com/date-and-everyday): date spots and easy weeknight meals
+- [Cities](https://ocgrub.com/cities/): browse independent restaurants by Orange County city
+- [News](https://ocgrub.com/news/): new openings, seasonal lists and local food stories
+- [About](https://ocgrub.com/about): who runs OCGrub and how picks are made
+
+## Occasion guides by city
+
+- [Anaheim Restaurants for Groups](https://ocgrub.com/cities/anaheim/restaurants-for-groups): Planning a group dinner in Anaheim? I picked six independent spots that actually work for a crowd, from Anaheim White House private rooms to Georgia's fried chicken bucket and a Filipino kamayan brunch.
+- [Costa Mesa Date Night Restaurants](https://ocgrub.com/cities/costa-mesa/date-night-restaurants): Six independent Costa Mesa date night restaurants, from Spanish tapas at VACA and wood-fired steaks at ARC to scratch-made Italian at Filomena's and a relaxed glass of wine at Tres Muchachos.
+- [Huntington Beach Birthday Dinner Restaurants](https://ocgrub.com/cities/huntington-beach/birthday-dinner-restaurants): Six independent Huntington Beach birthday dinner picks: Matsu's teppanyaki room, Capone's shareable pastas, Fred's patio over the pier, Riip pizza and beer, Anatolia kebab platters and crêpes in Old World Village.
+- [Santa Ana Date Night Restaurants](https://ocgrub.com/cities/santa-ana/date-night-restaurants): Six independent Santa Ana date night picks, honestly split between evening spots like Sonder and daytime dates at Le Hut Dinette and Alta Baja Market, plus Bella Cuba, Rafael's Kitchen and Chapter One.
+- [Fullerton Restaurants for Groups](https://ocgrub.com/cities/fullerton/restaurants-for-groups): Six independent Fullerton group restaurants: Stubrik's private dining room, Mulberry Street and Roman Cucina Italian, Roscoe's deli patio, Big B's barbecue family dinners and The Olde Ship pub.
+- [Date Night Restaurants in Laguna Beach](https://ocgrub.com/cities/laguna-beach/date-night-restaurants): My Laguna Beach date night picks run from dry-aged steaks in a 1934 house to live jazz in South Laguna and sushi above the coastline. Six independent spots, with prices and parking.
+- [Birthday Dinner Restaurants in Orange](https://ocgrub.com/cities/orange/birthday-dinner-restaurants): Six Orange birthday dinner picks from me: panoramic views at Orange Hill, a multi-course prix fixe at The Hobbit, and Old Towne favorites for brunch, burgers and Italian.
+- [Family Dinner Restaurants in Garden Grove](https://ocgrub.com/cities/garden-grove/family-dinner-restaurants): My Garden Grove family dinner list: all-you-can-eat Korean BBQ, Vietnamese seafood for sharing, halal shawarma, pho everyone can build their own way, and more.
+- [Family Dinner Restaurants in Irvine](https://ocgrub.com/cities/irvine/family-dinner-restaurants): Six Irvine family dinner picks from me: Southern comfort food by the lake, dosas and a lunch buffet, halal Uyghur noodles, pho with refills, and two Italian rooms.
+- [Restaurants for Groups in Tustin](https://ocgrub.com/cities/tustin/restaurants-for-groups): My Tustin group picks: Yucatán-inspired CHAAK Kitchen, Honda-Ya's tatami rooms, all-you-can-eat Korean BBQ, family-run Greek and Italian, and soup dumplings to share.
+
+## City guides
+
+- [Aliso Viejo Restaurants](https://ocgrub.com/cities/aliso-viejo/): independent restaurants in Aliso Viejo, CA
+- [Anaheim Restaurants](https://ocgrub.com/cities/anaheim/): independent restaurants in Anaheim, CA
+- [Brea Restaurants](https://ocgrub.com/cities/brea/): independent restaurants in Brea, CA
+- [Buena Park Restaurants](https://ocgrub.com/cities/buena-park/): independent restaurants in Buena Park, CA
+- [Costa Mesa Restaurants](https://ocgrub.com/cities/costa-mesa/): independent restaurants in Costa Mesa, CA
+- [Cypress Restaurants](https://ocgrub.com/cities/cypress/): independent restaurants in Cypress, CA
+- [Fountain Valley Restaurants](https://ocgrub.com/cities/fountain-valley/): independent restaurants in Fountain Valley, CA
+- [Fullerton Restaurants](https://ocgrub.com/cities/fullerton/): independent restaurants in Fullerton, CA
+- [Garden Grove Restaurants](https://ocgrub.com/cities/garden-grove/): independent restaurants in Garden Grove, CA
+- [Huntington Beach Restaurants](https://ocgrub.com/cities/huntington-beach/): independent restaurants in Huntington Beach, CA
+- [Irvine Restaurants](https://ocgrub.com/cities/irvine/): independent restaurants in Irvine, CA
+- [La Habra Restaurants](https://ocgrub.com/cities/la-habra/): independent restaurants in La Habra, CA
+- [La Palma Restaurants](https://ocgrub.com/cities/la-palma/): independent restaurants in La Palma, CA
+- [Laguna Beach Restaurants](https://ocgrub.com/cities/laguna-beach/): independent restaurants in Laguna Beach, CA
+- [Laguna Hills Restaurants](https://ocgrub.com/cities/laguna-hills/): independent restaurants in Laguna Hills, CA
+- [Laguna Niguel Restaurants](https://ocgrub.com/cities/laguna-niguel/): independent restaurants in Laguna Niguel, CA
+- [Los Alamitos Restaurants](https://ocgrub.com/cities/los-alamitos/): independent restaurants in Los Alamitos, CA
+- [Orange Restaurants](https://ocgrub.com/cities/orange/): independent restaurants in Orange, CA
+- [Placentia Restaurants](https://ocgrub.com/cities/placentia/): independent restaurants in Placentia, CA
+- [Rancho Santa Margarita Restaurants](https://ocgrub.com/cities/rancho-santa-margarita/): independent restaurants in Rancho Santa Margarita, CA
+- [San Clemente Restaurants](https://ocgrub.com/cities/san-clemente/): independent restaurants in San Clemente, CA
+- [San Juan Capistrano Restaurants](https://ocgrub.com/cities/san-juan-capistrano/): independent restaurants in San Juan Capistrano, CA
+- [Santa Ana Restaurants](https://ocgrub.com/cities/santa-ana/): independent restaurants in Santa Ana, CA
+- [Seal Beach Restaurants](https://ocgrub.com/cities/seal-beach/): independent restaurants in Seal Beach, CA
+- [Stanton Restaurants](https://ocgrub.com/cities/stanton/): independent restaurants in Stanton, CA
+- [Tustin Restaurants](https://ocgrub.com/cities/tustin/): independent restaurants in Tustin, CA
+- [Villa Park Restaurants](https://ocgrub.com/cities/villa-park/): independent restaurants in Villa Park, CA
+- [Westminster Restaurants](https://ocgrub.com/cities/westminster/): independent restaurants in Westminster, CA
+
+## Optional
+
+- [Newsletter](https://ocgrub.com/newsletter/): weekly Orange County restaurant picks
+- [Get Featured](https://ocgrub.com/get-featured/): information for restaurant owners
+- [RSS feed](https://ocgrub.com/feed.xml): latest OCGrub news articles

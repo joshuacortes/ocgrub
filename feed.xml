@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OCGrub News</title>
+    <link>https://ocgrub.com/news/</link>
+    <atom:link href="https://ocgrub.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>New openings, seasonal lists and independent restaurant stories from Orange County, picked by Joshua Cortes.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0800</lastBuildDate>
+    <item>
+      <title>Where to Book New Year's Eve Dinner in Orange County</title>
+      <link>https://ocgrub.com/news/new-years-eve-dinner-oc</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/new-years-eve-dinner-oc</guid>
+      <description>Seven independent OC spots running a set menu on Dec 31 — prix fixe dinners from $75 a person to a chef's tasting in Laguna.</description>
+    </item>
+    <item>
+      <title>Where to Take the Group for a Holiday Dinner in Orange County</title>
+      <link>https://ocgrub.com/news/holiday-group-dinner-oc</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/holiday-group-dinner-oc</guid>
+      <description>Six festive spots for a group holiday dinner — Christmas Eve menus, private rooms, and rooms that feel like December.</description>
+    </item>
+    <item>
+      <title>Pasta Bar Verde Is the Speakeasy Pasta Bar Hiding Downstairs at Verde in Costa Mesa</title>
+      <link>https://ocgrub.com/news/pasta-bar-verde-costa-mesa</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/pasta-bar-verde-costa-mesa</guid>
+      <description>Handmade pasta and Italian cocktails in a speakeasy bar downstairs at Verde.</description>
+    </item>
+    <item>
+      <title>Beer, Spirits, and Brisket at Webb's Grainworks in Aliso Viejo</title>
+      <link>https://ocgrub.com/news/webbs-grainworks-aliso-viejo</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/webbs-grainworks-aliso-viejo</guid>
+      <description>Brewery, distillery, and restaurant in one — with a caboose out back.</description>
+    </item>
+    <item>
+      <title>The 58-Ounce Cowboy Ribeye at THE RANCH in Anaheim</title>
+      <link>https://ocgrub.com/news/the-ranch-restaurant-anaheim</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/the-ranch-restaurant-anaheim</guid>
+      <description>Anaheim's special-occasion steakhouse, cooking from its own farm.</description>
+    </item>
+    <item>
+      <title>Crab and Shrimp Enchiladas at Cha Cha's in Downtown Brea</title>
+      <link>https://ocgrub.com/news/cha-chas-latin-kitchen-brea</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/cha-chas-latin-kitchen-brea</guid>
+      <description>Downtown Brea's lively Latin anchor since 2009.</description>
+    </item>
+    <item>
+      <title>Miso Tsukemen at Ramen &amp; Tsukemen TAO in Buena Park</title>
+      <link>https://ocgrub.com/news/ramen-tsukemen-tao-buena-park</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/ramen-tsukemen-tao-buena-park</guid>
+      <description>Michelin Bib Gourmand ramen — the tsukemen is the move.</description>
+    </item>
+    <item>
+      <title>Ropa Vieja and Rum Pepper Shrimp at Habana in Costa Mesa</title>
+      <link>https://ocgrub.com/news/habana-costa-mesa</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/habana-costa-mesa</guid>
+      <description>Thirty years of Cuban classics on a candlelit patio.</description>
+    </item>
+    <item>
+      <title>The OG Breakfast Burrito at LJ's Lil' Cafe in Cypress</title>
+      <link>https://ocgrub.com/news/ljs-lil-cafe-cypress</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/ljs-lil-cafe-cypress</guid>
+      <description>The burrito shed that went viral — now in a bigger Cypress spot.</description>
+    </item>
+    <item>
+      <title>Mixed Grill Kebabs Until 1 AM at Istanbul Grill in Fountain Valley</title>
+      <link>https://ocgrub.com/news/istanbul-grill-fountain-valley</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/istanbul-grill-fountain-valley</guid>
+      <description>Halal Turkish until 1 AM — and a Yelp Top 100 pick.</description>
+    </item>
+    <item>
+      <title>Lobster Bisque and Chateaubriand at The Cellar in Fullerton</title>
+      <link>https://ocgrub.com/news/the-cellar-fullerton</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/the-cellar-fullerton</guid>
+      <description>Fullerton's special-occasion French room since 1969.</description>
+    </item>
+    <item>
+      <title>Falafel Fried to Order at Sababa in Garden Grove</title>
+      <link>https://ocgrub.com/news/sababa-falafel-shop-garden-grove</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/sababa-falafel-shop-garden-grove</guid>
+      <description>4.8 stars for falafel fried to order.</description>
+    </item>
+    <item>
+      <title>Dubai Pancakes in a 1920s Gas Station at The Filling Station in Orange</title>
+      <link>https://ocgrub.com/news/the-filling-station-cafe-orange</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/the-filling-station-cafe-orange</guid>
+      <description>Breakfast until 2:30 in a 1920s gas station.</description>
+    </item>
+    <item>
+      <title>Chilaquiles and Weekend Menudo at El Cantarito in Placentia</title>
+      <link>https://ocgrub.com/news/el-cantarito-placentia</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/el-cantarito-placentia</guid>
+      <description>Old Town Placentia's family Mexican kitchen since 2002.</description>
+    </item>
+    <item>
+      <title>Bluefin Tuna Tostadas at Lola Gaspar in Downtown Santa Ana</title>
+      <link>https://ocgrub.com/news/lola-gaspar-santa-ana</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/lola-gaspar-santa-ana</guid>
+      <description>A Bib Gourmand taqueria in the Santora Building.</description>
+    </item>
+    <item>
+      <title>Lobster Enchiladas at Yucatan Grill in Seal Beach</title>
+      <link>https://ocgrub.com/news/yucatan-grill-seal-beach</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/yucatan-grill-seal-beach</guid>
+      <description>Seal Beach's Yucatecan family spot since 1988.</description>
+    </item>
+    <item>
+      <title>Gnocchi Catanzaro at Roma D'Italia in Tustin</title>
+      <link>https://ocgrub.com/news/roma-ditalia-tustin</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/roma-ditalia-tustin</guid>
+      <description>Old Town Tustin's Italian original since 1961.</description>
+    </item>
+    <item>
+      <title>Bún Bò Huế at Ngự Bình in Westminster</title>
+      <link>https://ocgrub.com/news/ngu-binh-westminster</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/ngu-binh-westminster</guid>
+      <description>OC's only Huế-focused restaurant.</description>
+    </item>
+    <item>
+      <title>Hatch Green Chile and Navajo Tacos in La Habra</title>
+      <link>https://ocgrub.com/news/the-green-chile-la-habra</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/the-green-chile-la-habra</guid>
+      <description>New Mexican cooking from a family recipe book — Navajo tacos and stuffed sopapillas.</description>
+    </item>
+    <item>
+      <title>Old-School Italian in La Palma at A’Roma</title>
+      <link>https://ocgrub.com/news/a-roma-ristorante-la-palma</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/a-roma-ristorante-la-palma</guid>
+      <description>Rigatoni alla vodka and fettuccine Alfredo in La Palma's family-run Italian room.</description>
+    </item>
+    <item>
+      <title>Pastrami and Fresh Rye at Katella Deli in Los Alamitos</title>
+      <link>https://ocgrub.com/news/katella-deli-los-alamitos</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/katella-deli-los-alamitos</guid>
+      <description>A 1964 Los Alamitos landmark for pastrami, matzo ball soup, and the bakery case.</description>
+    </item>
+    <item>
+      <title>New Late Night Taco Spot Opens in Anaheim</title>
+      <link>https://ocgrub.com/news/taco-spot-anaheim</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/taco-spot-anaheim</guid>
+      <description>Where to go when the late-night craving hits.</description>
+    </item>
+    <item>
+      <title>Top 10 Burger Joints in Orange County 2026</title>
+      <link>https://ocgrub.com/news/top-10-burgers-oc</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/top-10-burgers-oc</guid>
+      <description>Smash burgers to gourmet stacks, across OC.</description>
+    </item>
+    <item>
+      <title>OCGrub Launches New Food Deals Section</title>
+      <link>https://ocgrub.com/news/ocgrub-deals-launch</link>
+      <guid isPermaLink="true">https://ocgrub.com/news/ocgrub-deals-launch</guid>
+      <description>Free deal submissions for independent OC restaurants, no commissions.</description>
+    </item>
+  </channel>
+</rss>
