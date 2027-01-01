@@ -1,4 +1,39 @@
 const newsArticles = [
+  {
+    title: "Best Restaurants in Orange County \u2014 January 2027",
+    slug: "best-restaurants-in-orange-county-january-2027",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/jan2027-hero-pillar-smoke-queen.jpg?raw=true",
+    meta: "Orange County \u00b7 January 2027",
+    excerpt: "Ten independent places I'd book this month, from Okinawan soba in Tustin to a Laguna Beach splurge."
+  },
+  {
+    title: "Best Date Night Restaurants in Orange County \u2014 January 2027",
+    slug: "best-date-night-restaurants-orange-county-january-2027",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/jan2027-hero-date-cellar.jpg?raw=true",
+    meta: "Orange County \u00b7 Date Night",
+    excerpt: "Seven romantic independent rooms for a January date, from a Fullerton cellar to shared paella in Costa Mesa."
+  },
+  {
+    title: "Best Restaurants for Groups in Orange County \u2014 January 2027",
+    slug: "best-restaurants-for-groups-orange-county-january-2027",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/jan2027-hero-groups-habana-patio.jpg?raw=true",
+    meta: "Orange County \u00b7 Groups",
+    excerpt: "Verified private rooms, dim sum carts and shareable menus \u2014 seven independent places that work for a crowd."
+  },
+  {
+    title: "New Restaurants to Try in Orange County \u2014 January 2027",
+    slug: "new-restaurants-to-try-orange-county-january-2027",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/jan2027-hero-new-tifosi-oven.jpg?raw=true",
+    meta: "Orange County \u00b7 New Openings",
+    excerpt: "Fall 2026 openings in Irvine, Costa Mesa, Anaheim and Cypress, plus two hidden rooms to find this month."
+  },
+  {
+    title: "Best Cheap Eats in Orange County \u2014 January 2027",
+    slug: "best-cheap-eats-orange-county-january-2027",
+    img: "https://github.com/joshuacortes/ocgrub/blob/main/photos/jan2027-hero-cheap-sababa.jpg?raw=true",
+    meta: "Orange County \u00b7 Cheap Eats",
+    excerpt: "$2.50 tacos, a $5.25 pasty and an $11.99 falafel pita \u2014 seven independent bargains for January."
+  },
 
   {
     title: "Where to Book New Year's Eve Dinner in Orange County",
